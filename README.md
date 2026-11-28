@@ -67,6 +67,25 @@
 
 <br />
 
+<!-- LIVE GITHUB DATA CENTER -->
+<br />
+
+<div align="center">
+  <h2>▌ LIVE DATA CENTER</h2>
+  <code>root@lyc6:~$ ./github --telemetry</code>
+  <br /><br />
+  <a href="https://github.com/yicongl1">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=yicongl1&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E676&icon_color=00E676&text_color=C9F7D5&ring_color=00E676" alt="Yicong's GitHub statistics" />
+  </a>
+  <a href="https://github.com/yicongl1">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yicongl1&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E676&text_color=C9F7D5" alt="Most used languages" />
+  </a>
+  <br /><br />
+  <sub>LIVE METRICS · AUTOMATICALLY GENERATED · DATA PROVIDED BY GITHUB</sub>
+</div>
+
+---
+
 <div align="center">
   <h2>▌ TOOLCHAIN</h2>
   <code>root@lyc6:~$ ./tools --list</code>
