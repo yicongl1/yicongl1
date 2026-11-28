@@ -20,7 +20,7 @@ const projects = data.projects.map((p,i) => {
   return `<a href="${esc(p.url)}" target="_blank"><g><rect x="${x}" y="${y}" width="348" height="132" rx="10" class="panel clickable"/><text x="${x+20}" y="${y+28}" class="micro green">NODE_${esc(p.code)} / ${esc(p.category)}</text><text x="${x+20}" y="${y+65}" class="project">${esc(p.title)}</text><text x="${x+20}" y="${y+94}" class="small muted">${esc(p.detail)}</text><text x="${x+20}" y="${y+116}" class="micro green">OPEN REPOSITORY ↗</text></g></a>`;
 }).join("");
 const tools = data.tools.map((t,i)=> {
-  const x=74+(i%3)*170, y=1080+Math.floor(i/3)*42;
+  const x=74+(i%3)*170, y=1030+Math.floor(i/3)*42;
   return `<g><rect x="${x}" y="${y}" width="148" height="28" rx="5" fill="#0a2415" stroke="#176b3d"/><text x="${x+74}" y="${y+19}" text-anchor="middle" class="micro light">${esc(t)}</text></g>`;
 }).join("");
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="1190" viewBox="0 0 1200 1190" role="img" aria-labelledby="title desc">
