@@ -6,97 +6,103 @@ with open(os.path.join(ROOT, "data.json"), encoding="utf-8") as f:
     DATA = json.load(f)
 
 CFG = DATA.get("animation", {})
-W, H = int(CFG.get("width", 1440)), int(CFG.get("height", 780))
+W, H = int(CFG.get("width", 1920)), int(CFG.get("height", 1000))
 FPS = int(CFG.get("fps", 24))
 SECONDS = float(CFG.get("duration_seconds", 8))
-N = int(FPS * SECONDS)
-COLS = int(CFG.get("columns", 62))
-DURATION_MS = round(1000 / FPS)
+N = FPS * int(SECONDS)
+COLS = int(CFG.get("columns", 104))
 CELL = W / COLS
+DURATION_MS = round(1000 / FPS)
 FONT_PATH = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
-FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
-FONT = ImageFont.truetype(FONT_PATH, max(15, int(CELL * .68)))
-NAME_FONT = ImageFont.truetype(FONT_BOLD, 88)
+BOLD_PATH = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
+RAIN_FONT = ImageFont.truetype(FONT_PATH, 19)
+SMALL = ImageFont.truetype(FONT_PATH, 19)
+LABEL = ImageFont.truetype(BOLD_PATH, 23)
+NAME = ImageFont.truetype(BOLD_PATH, 112)
+SUB = ImageFont.truetype(FONT_PATH, 27)
 OUT = os.path.join(ROOT, "profile-animated.gif")
 
-# Each column has a fixed phase and speed. Moving the head by a fractional
-# number of pixels every frame creates continuous motion instead of frame jumps.
 rng = random.Random(20261128)
+glyphs = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZアイウエオカキクケコサシスセソタチツテト"
 streams = []
 for i in range(COLS):
     streams.append({
-        "x": int(i * CELL + CELL * .18),
+        "x": int(i * CELL + CELL * .16),
         "start": rng.uniform(-H, H),
-        "speed": rng.uniform(95, 190),  # pixels / second
-        "length": rng.randint(10, 25),
-        "phase": rng.randint(0, 1_000_000)
+        "speed": rng.uniform(125, 250),
+        "length": rng.randint(12, 30),
+        "phase": rng.randrange(100000),
+        "glyphs": [rng.choice(glyphs) for _ in range(42)]
     })
 
-# Fixed dark background and restrained vignette.
+# Deep black-green background with a subtle vignette.
 base = Image.new("RGB", (W, H))
-p = base.load()
+px = base.load()
 for y in range(H):
-    vy = abs(y - H * .5) / (H * .5)
+    vy = abs(y - H / 2) / (H / 2)
     for x in range(W):
-        vx = abs(x - W * .5) / (W * .5)
-        shade = max(0.0, 1 - .28 * max(vx, vy))
-        p[x, y] = (int(2 * shade), int(10 * shade), int(7 * shade))
+        vx = abs(x - W / 2) / (W / 2)
+        shade = 1 - .22 * max(vx, vy)
+        px[x, y] = (int(1 * shade), int(8 * shade), int(5 * shade))
+base = base.convert("RGBA")
 
-# Very subtle grid, almost hidden behind the rain.
+# Very faint technical grid and edge framing.
 grid = Image.new("RGBA", (W, H), (0, 0, 0, 0))
 gd = ImageDraw.Draw(grid)
-for x in range(0, W, 48):
-    gd.line((x, 0, x, H), fill=(0, 90, 45, 12), width=1)
-for y in range(0, H, 48):
-    gd.line((0, y, W, y), fill=(0, 90, 45, 12), width=1)
-base = Image.alpha_composite(base.convert("RGBA"), grid)
+for x in range(0, W, 64):
+    gd.line((x, 0, x, H), fill=(0, 120, 62, 16), width=1)
+for y in range(0, H, 64):
+    gd.line((0, y, W, y), fill=(0, 120, 62, 16), width=1)
+gd.rounded_rectangle((26, 26, W-26, H-26), radius=14, outline=(0, 230, 118, 100), width=2)
+base = Image.alpha_composite(base, grid)
 
 frames = []
 for frame_no in range(N):
     t = frame_no / FPS
     frame = base.copy()
     rain = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(rain)
+    rd = ImageDraw.Draw(rain)
 
-    for idx, stream in enumerate(streams):
-        x = stream["x"]
-        head = (stream["start"] + stream["speed"] * t) % (H + stream["length"] * 28) - stream["length"] * 28
-        for j in range(stream["length"]):
-            y = head - j * 27
-            if -30 <= y < H + 20:
-                # A deterministic pseudo-random binary digit that changes over time.
-                bit = "1" if ((stream["phase"] + frame_no // 5 + j * 13) % 7) < 3 else "0"
-                fade = max(0, 1 - j / stream["length"])
-                green = int(70 + 155 * fade)
-                alpha = int(30 + 225 * fade)
+    for s in streams:
+        head = (s["start"] + s["speed"] * t) % (H + s["length"] * 23) - s["length"] * 23
+        for j in range(s["length"]):
+            y = head - j * 23
+            if -28 < y < H + 20:
+                glyph = s["glyphs"][(j + frame_no // 8) % len(s["glyphs"])]
+                fade = 1 - j / s["length"]
+                alpha = int(22 + 205 * fade)
                 if j == 0:
-                    color = (205, 255, 225, 245)
+                    color = (205, 255, 225, 250)
                 else:
-                    color = (0, green, int(55 + 65 * fade), alpha)
-                d.text((x, y), bit, font=FONT, fill=color)
+                    color = (0, int(85 + 140 * fade), int(48 + 60 * fade), alpha)
+                rd.text((s["x"], y), glyph, font=RAIN_FONT, fill=color)
 
-    # Subtle glow only around the brightest leading digits; keep the image crisp.
-    glow = rain.filter(ImageFilter.GaussianBlur(5))
-    frame = Image.alpha_composite(frame, glow)
+    # Slight glow on the rain, then crisp glyphs above it.
+    frame = Image.alpha_composite(frame, rain.filter(ImageFilter.GaussianBlur(3)))
     frame = Image.alpha_composite(frame, rain)
 
-    # Minimal name plate: no slogans, no decorative strike-through lines.
-    plate = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    pd = ImageDraw.Draw(plate)
-    box = (W * .19, H * .39, W * .81, H * .64)
-    pd.rounded_rectangle(box, radius=18, fill=(0, 8, 6, 172), outline=(0, 210, 105, 65), width=2)
-    name = DATA.get("identity", {}).get("name", "YICONG LI")
-    bbox = pd.textbbox((0, 0), name, font=NAME_FONT)
-    tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
-    pd.text(((W - tw) / 2, H * .465), name, font=NAME_FONT, fill=(225, 255, 236, 255))
-    frame = Image.alpha_composite(frame, plate)
+    # Central translucent glass panel keeps the identity readable while rain remains visible.
+    panel = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    pd = ImageDraw.Draw(panel)
+    panel_box = (W*.105, H*.265, W*.895, H*.735)
+    pd.rounded_rectangle(panel_box, radius=26, fill=(0, 8, 6, 210), outline=(0, 230, 118, 115), width=2)
+
+    # Animated small status points, restrained and functional.
+    pulse = int(130 + 100 * (0.5 + 0.5 * math.sin(2 * math.pi * frame_no / FPS)))
+    pd.ellipse((W*.135, H*.315, W*.135+12, H*.315+12), fill=(60, 255, 150, pulse))
+    pd.text((W*.15, H*.303), "LYC6  /  PERSONAL PROFILE", font=SMALL, fill=(95, 235, 155, 255))
+    pd.text((W*.14, H*.405), DATA.get("identity", {}).get("name", "YICONG LI"), font=NAME, fill=(232, 255, 240, 255))
+    pd.line((W*.14, H*.535, W*.54, H*.535), fill=(0, 230, 118, 230), width=4)
+    pd.text((W*.14, H*.575), "城市工程  ·  地理空间数据  ·  数字技术", font=SUB, fill=(95, 235, 155, 255))
+    pd.text((W*.14, H*.655), "点击进入个人网站  →  www.lyc6.com", font=LABEL, fill=(220, 255, 232, 255))
+    pd.text((W*.86, H*.305), "ONLINE", font=SMALL, fill=(95, 235, 155, 220), anchor="ra")
+    pd.text((W*.86, H*.675), "YICONG LI  /  GITHUB", font=SMALL, fill=(65, 150, 100, 230), anchor="ra")
+    frame = Image.alpha_composite(frame, panel)
     frames.append(frame.convert("RGB"))
 
-# Use one shared palette for all frames to prevent color flicker.
-palette = frames[0].quantize(colors=128, method=Image.Quantize.MEDIANCUT)
+# Shared palette prevents color pumping between frames.
+palette = frames[0].quantize(colors=192, method=Image.Quantize.MEDIANCUT)
 frames = [im.quantize(palette=palette, dither=Image.Dither.NONE) for im in frames]
-frames[0].save(
-    OUT, save_all=True, append_images=frames[1:], duration=DURATION_MS,
-    loop=0, optimize=True, disposal=2
-)
-print(f"Generated {OUT}: {W}x{H}, {N} frames, {FPS} FPS, {os.path.getsize(OUT)} bytes")
+frames[0].save(OUT, save_all=True, append_images=frames[1:], duration=DURATION_MS,
+               loop=0, optimize=True, disposal=2)
+print(f"Generated {OUT}: {W}x{H}, {N} frames at {FPS} FPS, {os.path.getsize(OUT)} bytes")
