@@ -12,11 +12,17 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-gif-main
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -29,7 +35,9 @@ jobs:
           git add profile/profile-animated.gif
           if git diff --cached --quiet; then
             echo "GIF is already up to date"
-          else
-            git commit -m "Generate animated GitHub profile GIF"
-            git push
+            exit 0
           fi
+          git commit -m "Generate animated GitHub profile GIF"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
