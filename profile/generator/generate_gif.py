@@ -14,17 +14,16 @@ COLS = int(CFG.get("columns", 104))
 CELL = W / COLS
 DURATION_MS = round(1000 / FPS)
 FONT_PATH = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
-CJK_PATH = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
 BOLD_PATH = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 RAIN_FONT = ImageFont.truetype(FONT_PATH, 19)
 SMALL = ImageFont.truetype(FONT_PATH, 19)
-LABEL = ImageFont.truetype(CJK_PATH, 25, index=0)
+LABEL = ImageFont.truetype(FONT_PATH, 27)
 NAME = ImageFont.truetype(BOLD_PATH, 112)
-SUB = ImageFont.truetype(CJK_PATH, 27, index=0)
+SUB = ImageFont.truetype(BOLD_PATH, 27)
 OUT = os.path.join(ROOT, "profile-animated.gif")
 
 rng = random.Random(20261128)
-glyphs = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZアイウエオカキクケコサシスセソタチツテト"
+glyphs = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 streams = []
 for i in range(COLS):
     streams.append({
@@ -94,15 +93,15 @@ for frame_no in range(N):
     pd.text((W*.15, H*.303), "LYC6  /  PERSONAL PROFILE", font=SMALL, fill=(95, 235, 155, 255))
     pd.text((W*.14, H*.405), DATA.get("identity", {}).get("name", "YICONG LI"), font=NAME, fill=(232, 255, 240, 255))
     pd.line((W*.14, H*.535, W*.54, H*.535), fill=(0, 230, 118, 230), width=4)
-    pd.text((W*.14, H*.575), "城市工程  ·  地理空间数据  ·  数字技术", font=SUB, fill=(95, 235, 155, 255))
-    pd.text((W*.14, H*.655), "www.lyc6.com", font=LABEL, fill=(0, 230, 118, 255))
+    pd.text((W*.14, H*.575), "URBAN ENGINEERING  /  GEO DATA  /  DIGITAL TECHNOLOGY", font=SUB, fill=(95, 235, 155, 255))
+    pd.text((W*.14, H*.655), "WWW.LYC6.COM", font=LABEL, fill=(0, 230, 118, 255))
     pd.text((W*.86, H*.305), "ONLINE", font=SMALL, fill=(95, 235, 155, 220), anchor="ra")
     pd.text((W*.86, H*.675), "YICONG LI  /  GITHUB", font=SMALL, fill=(65, 150, 100, 230), anchor="ra")
     frame = Image.alpha_composite(frame, panel)
     frames.append(frame.convert("RGB"))
 
 # Shared palette prevents color pumping between frames.
-palette = frames[0].quantize(colors=192, method=Image.Quantize.MEDIANCUT)
+palette = frames[0].quantize(colors=128, method=Image.Quantize.MEDIANCUT)
 frames = [im.quantize(palette=palette, dither=Image.Dither.NONE) for im in frames]
 frames[0].save(OUT, save_all=True, append_images=frames[1:], duration=DURATION_MS,
                loop=0, optimize=True, disposal=2)
