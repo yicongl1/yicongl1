@@ -33,12 +33,14 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp profile/profile-animated.gif /tmp/profile-animated.gif
+          git fetch origin main
+          git reset --hard origin/main
+          cp /tmp/profile-animated.gif profile/profile-animated.gif
           git add profile/profile-animated.gif
           if git diff --cached --quiet; then
             echo "GIF is already up to date"
             exit 0
           fi
           git commit -m "Generate animated profile GIF"
-          git fetch origin main
-          git rebase origin/main
           git push origin HEAD:main
