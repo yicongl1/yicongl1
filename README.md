@@ -1,7 +1,7 @@
 <!-- LYC6 / MATRIX PROFILE -->
 <div align="center">
   <a href="https://www.lyc6.com/" title="点击进入我的个人网站">
-    <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/profile/profile-animated.gif?v=7" width="100%" alt="Yicong Li｜Matrix 数字雨个人主页｜点击进入 lyc6.com" />
+    <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/profile/profile-animated.gif?v=8" width="100%" alt="Yicong Li｜Matrix 数字雨个人主页｜点击进入 lyc6.com" />
   </a>
 </div>
 
@@ -11,16 +11,29 @@
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-stats.svg" width="100%" alt="GitHub 数据中心" />
-  <a href="https://github.com/yicongl1">
-    <img src="https://github-readme-stats.vercel.app/api?username=yicongl1&show_icons=true&hide_border=true&bg_color=020A07&title_color=00E676&icon_color=00E676&text_color=C9F7D5&ring_color=00E676&include_all_commits=true" width="49%" height="185" alt="GitHub 统计" />
-  </a>
-  <a href="https://github.com/yicongl1">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yicongl1&layout=compact&hide_border=true&bg_color=020A07&title_color=00E676&text_color=C9F7D5&langs_count=8" width="49%" height="185" alt="常用语言分布" />
-  </a>
-  <a href="https://github.com/yicongl1">
-    <img src="https://streak-stats.demolab.com?user=yicongl1&theme=dark&hide_border=true&background=020A07&ring=00E676&fire=00E676&currStreakLabel=00E676&sideLabels=C9F7D5&dates=83C99D" width="100%" height="185" alt="GitHub 连续贡献统计" />
-  </a>
 </div>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/yicongl1">
+        <img src="https://github-readme-stats.vercel.app/api?username=yicongl1&show_icons=true&hide_border=true&bg_color=020A07&title_color=00E676&icon_color=00E676&text_color=C9F7D5&ring_color=00E676&include_all_commits=true" width="100%" alt="GitHub 统计" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/yicongl1">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yicongl1&layout=compact&hide_border=true&bg_color=020A07&title_color=00E676&text_color=C9F7D5&langs_count=8" width="100%" alt="常用语言分布" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/yicongl1">
+        <img src="https://streak-stats.demolab.com?user=yicongl1&theme=dark&hide_border=true&background=020A07&ring=00E676&fire=00E676&currStreakLabel=00E676&sideLabels=C9F7D5&dates=83C99D" width="100%" alt="GitHub 连续贡献统计" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-tech.svg" width="100%" alt="技术栈" />
@@ -33,7 +46,7 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-education.svg?v=2" width="100%" alt="教育与研究" />
+  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-education.svg" width="100%" alt="教育与研究" />
   <a href="https://www.utc.fr/"><img src="https://img.shields.io/badge/UTC-城市工程-075E43?style=flat-square" height="28" /></a>
   <a href="https://www.shu.edu.cn/"><img src="https://img.shields.io/badge/Shanghai_University-信息工程背景-075E43?style=flat-square" height="28" /></a>
   <a href="https://www.utc.fr/"><img src="https://img.shields.io/badge/Research-城市系统-075E43?style=flat-square" height="28" /></a>
