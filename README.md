@@ -45,15 +45,7 @@
   <a href="https://gohugo.io/"><img src="https://img.shields.io/badge/Hugo-087E55?style=flat-square&logo=hugo&logoColor=white" height="28" /></a>
 </div>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-education.svg" width="100%" alt="教育与研究" />
-  <a href="https://www.utc.fr/"><img src="https://img.shields.io/badge/UTC-城市工程-075E43?style=flat-square" height="28" /></a>
-  <a href="https://www.shu.edu.cn/"><img src="https://img.shields.io/badge/Shanghai_University-信息工程背景-075E43?style=flat-square" height="28" /></a>
-  <a href="https://www.utc.fr/"><img src="https://img.shields.io/badge/Research-城市系统-075E43?style=flat-square" height="28" /></a>
-  <a href="https://github.com/yicongl1/Dunkerque-Heatwave-Sensitivity"><img src="https://img.shields.io/badge/Geo--Data-空间分析-075E43?style=flat-square" height="28" /></a>
-  <a href="https://github.com/yicongl1/TN09-BEST-Territorial-Well-Being"><img src="https://img.shields.io/badge/Well--being-地域福祉-075E43?style=flat-square" height="28" /></a>
-  <a href="https://github.com/yicongl1"><img src="https://img.shields.io/badge/Next_Step-就业_or_博士-075E43?style=flat-square" height="28" /></a>
-</div>
+
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-projects.svg" width="100%" alt="项目入口" />
