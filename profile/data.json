@@ -3,5 +3,11 @@
   "eyebrow": "LYC6  /  PERSONAL DIGITAL SPACE",
   "headline": "CITIES  ·  DATA  ·  DIGITAL WORLDS",
   "statement": "Exploring connections between urban systems, spatial data and technology.",
-  "signature": "BUILD WITH PURPOSE  /  EXPLORE WITH CURIOSITY"
+  "signature": "BUILD WITH PURPOSE  /  EXPLORE WITH CURIOSITY",
+  "animation": {
+    "orbit_seconds": 42,
+    "pulse_seconds": 5,
+    "twinkle_seconds": 3.6,
+    "scan_seconds": 9
+  }
 }
