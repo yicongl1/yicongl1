@@ -37,7 +37,7 @@ jobs:
             echo "GIF is already up to date"
             exit 0
           fi
-          git commit -m "Generate animated GitHub profile GIF"
+          git commit -m "Generate animated profile GIF"
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
