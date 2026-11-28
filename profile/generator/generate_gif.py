@@ -55,5 +55,7 @@ for k in range(N):
  d.text((48,366),"PERSONAL PROFILE INTERFACE",font=ft(7),fill=dim); d.text((545,366),"BUILD · EXPLORE · CONNECT",font=ft(7),fill=dim)
  frames.append(frame.convert("RGB"))
 out=os.path.join(ROOT,"profile-animated.gif")
-palette=frames[0].convert("P",palette=Image.Palette.ADAPTIVE,colors=96)\nframes=[im.quantize(palette=palette,dither=Image.Dither.NONE) for im in frames]\nframes[0].save(out,save_all=True,append_images=frames[1:],duration=duration,loop=0,optimize=True,disposal=2)
+palette=frames[0].convert("P",palette=Image.Palette.ADAPTIVE,colors=96)
+frames=[im.quantize(palette=palette,dither=Image.Dither.NONE) for im in frames]
+frames[0].save(out,save_all=True,append_images=frames[1:],duration=duration,loop=0,optimize=True,disposal=2)
 print(f"Generated {out} ({os.path.getsize(out)} bytes, {N} frames)")
