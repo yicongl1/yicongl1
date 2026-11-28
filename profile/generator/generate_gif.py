@@ -44,7 +44,7 @@ for k in range(N):
  d.line((42,42,678,42),fill=(60,190,120,110)); d.text((46,57),data["identity"]["eyebrow"],font=ft(9),fill=green)
  d.text((44,142),data["identity"]["name"],font=ft(49,True),fill=white); d.line((48,163,360,163),fill=(85,244,154,190),width=2)
  d.text((48,198),data["identity"]["headline"],font=ft(11),fill=(114,239,168,255))
- words=data["statement"].split(); lines=[]; line=""
+ statement=data.get("about",{}).get("en",data.get("statement","")); words=statement.split(); lines=[]; line=""
  for word in words:
   cand=(line+" "+word).strip()
   if d.textlength(cand,font=ft(11))>340 and line: lines.append(line); line=word
