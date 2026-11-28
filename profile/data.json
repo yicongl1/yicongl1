@@ -1,0 +1,78 @@
+{
+  "name": "YICONG LI",
+  "tagline": "URBAN SYSTEMS  /  GEO DATA  /  DIGITAL WORLDS",
+  "intro": "Exploring the intersection of cities, data and technology.",
+  "focus": [
+    {
+      "code": "01",
+      "title": "LYC6 ECOSYSTEM",
+      "detail": "Build a connected personal digital world"
+    },
+    {
+      "code": "02",
+      "title": "GEO-DATA",
+      "detail": "Explore spatial analysis and urban systems"
+    },
+    {
+      "code": "03",
+      "title": "DIGITAL TOOLS",
+      "detail": "Create practical tools and experiences"
+    }
+  ],
+  "projects": [
+    {
+      "code": "01",
+      "title": "LYC6",
+      "category": "PERSONAL ECOSYSTEM",
+      "detail": "Personal website and evolving digital ecosystem.",
+      "url": "https://github.com/yicongl1/yicongl1.github.io"
+    },
+    {
+      "code": "02",
+      "title": "BEST",
+      "category": "TERRITORIAL RESEARCH",
+      "detail": "Territorial systems, indicators, balance and well-being.",
+      "url": "https://github.com/yicongl1/TN09-BEST-Territorial-Well-Being"
+    },
+    {
+      "code": "03",
+      "title": "DUNKERQUE GIS",
+      "category": "GEO-SPATIAL ANALYSIS",
+      "detail": "GIS-based urban heatwave sensitivity analysis.",
+      "url": "https://github.com/yicongl1/Dunkerque-Heatwave-Sensitivity"
+    },
+    {
+      "code": "04",
+      "title": "MOEX / OPC",
+      "category": "CONSTRUCTION",
+      "detail": "Construction site coordination and work monitoring.",
+      "url": "https://github.com/yicongl1/TN10-MOEX-OPC-Portfolio"
+    },
+    {
+      "code": "05",
+      "title": "DRONE DELIVERY",
+      "category": "MOBILITY",
+      "detail": "Drone delivery project exploring urban logistics.",
+      "url": "https://github.com/yicongl1/Drone-Delivery-2022"
+    },
+    {
+      "code": "06",
+      "title": "VEHICLE SHARE",
+      "category": "DATA",
+      "detail": "Vehicle-sharing database and data structure project.",
+      "url": "https://github.com/yicongl1/Vehicle-Share-Database"
+    }
+  ],
+  "tools": [
+    "PYTHON",
+    "JUPYTER",
+    "ARCGIS",
+    "EXCEL",
+    "GIT",
+    "HUGO"
+  ],
+  "links": {
+    "website": "https://www.lyc6.com/",
+    "github": "https://github.com/yicongl1"
+  }
+}
