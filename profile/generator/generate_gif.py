@@ -2,8 +2,8 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import json, math, os
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),".."))
 with open(os.path.join(ROOT,"data.json"),encoding="utf-8") as f: data=json.load(f)
-W,H,N=720,390,24
-duration=max(80,int(float(data.get("animation",{}).get("orbit_seconds",42))*1000/N))
+W,H,N=720,390,240
+duration=max(80,int(float(data.get("animation",{}).get("orbit_seconds",24))*1000/N))
 def ft(size,bold=False):
  paths=(["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"] if bold else ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"])
  for p in paths:
@@ -42,18 +42,18 @@ for k in range(N):
   al=int(45+120*(.5+.5*math.sin(a*2+i*1.4))); d.ellipse((x-1,y-1,x+1,y+1),fill=(80,239,154,al))
  white=(233,255,241,255); green=(112,230,162,255); muted=(179,217,193,255); dim=(57,125,88,255)
  d.line((42,42,678,42),fill=(60,190,120,110)); d.text((46,57),data["identity"]["eyebrow"],font=ft(9),fill=green)
- d.text((44,142),data["identity"]["name"],font=ft(49,True),fill=white); d.line((48,163,360,163),fill=(85,244,154,190),width=2)
- d.text((48,198),data["identity"]["headline"],font=ft(11),fill=(114,239,168,255))
+ d.text((44,142),data["identity"]["name"],font=ft(49,True),fill=white); d.line((48,190,360,190),fill=(85,244,154,190),width=2)
+ d.text((48,211),data["identity"]["headline"],font=ft(11),fill=(114,239,168,255))
  statement=data.get("about",{}).get("en",data.get("statement","")); words=statement.split(); lines=[]; line=""
  for word in words:
   cand=(line+" "+word).strip()
   if d.textlength(cand,font=ft(11))>340 and line: lines.append(line); line=word
   else: line=cand
  if line: lines.append(line)
- for i,line in enumerate(lines[:2]): d.text((48,226+i*18),line,font=ft(11),fill=muted)
+ for i,line in enumerate(lines[:2]): d.text((48,239+i*18),line,font=ft(11),fill=muted)
  d.text((48,335),data["identity"]["signature"],font=ft(8),fill=(85,201,135,255))
  d.text((48,366),"PERSONAL PROFILE INTERFACE",font=ft(7),fill=dim); d.text((545,366),"BUILD · EXPLORE · CONNECT",font=ft(7),fill=dim)
- frames.append(frame.convert("P",palette=Image.Palette.ADAPTIVE,colors=96))
+ frames.append(frame.convert("RGB"))
 out=os.path.join(ROOT,"profile-animated.gif")
-frames[0].save(out,save_all=True,append_images=frames[1:],duration=duration,loop=0,optimize=True,disposal=2)
+palette=frames[0].convert("P",palette=Image.Palette.ADAPTIVE,colors=96)\nframes=[im.quantize(palette=palette,dither=Image.Dither.NONE) for im in frames]\nframes[0].save(out,save_all=True,append_images=frames[1:],duration=duration,loop=0,optimize=True,disposal=2)
 print(f"Generated {out} ({os.path.getsize(out)} bytes, {N} frames)")
