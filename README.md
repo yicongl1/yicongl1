@@ -10,7 +10,7 @@
 <div align="center"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-now.svg" width="100%" alt="近期动态" /></div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-stats.svg?v=2" width="100%" alt="GitHub 数据中心" />
+  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-stats.svg?v=3" width="100%" alt="GitHub 数据中心" />
 </div>
 
 <table width="100%">
@@ -74,31 +74,31 @@
 
 <table width="90%" align="center">
   <tr>
-    <td width="50%" align="center" valign="middle">
+    <td width="50%" align="center" valign="top">
       <a href="https://www.lyc6.com/projects/personal-website/"><img src="https://img.shields.io/badge/PERSONAL-Personal_Website-397B70?style=flat-square&logo=googlechrome&logoColor=white" /></a><br/>
       <sub>2024 – Present · Hugo / JavaScript</sub><br/>
       三语个人网站、数据驱动页面与简历生成器。
     </td>
-    <td width="50%" align="center" valign="middle">
+    <td width="50%" align="center" valign="top">
       <a href="https://www.lyc6.com/projects/dunkerque-heatwave/"><img src="https://img.shields.io/badge/GIS-Dunkerque_Heatwave-397B70?style=flat-square&logo=esri&logoColor=white" /></a><br/>
       <sub>2023 · GIS / ArcGIS</sub><br/>
       城市热浪敏感性与空间分析。
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="middle">
+    <td width="50%" align="center" valign="top">
       <a href="https://www.lyc6.com/projects/bordeaux-airbnb/"><img src="https://img.shields.io/badge/DATA-Bordeaux_Airbnb-4776A8?style=flat-square&logo=python&logoColor=white" /></a><br/>
       <sub>2024 · Python / Data Science</sub><br/>
       数据探索、空间分析与房价预测。
     </td>
-    <td width="50%" align="center" valign="middle">
+    <td width="50%" align="center" valign="top">
       <a href="https://www.lyc6.com/projects/mppt-direct/"><img src="https://img.shields.io/badge/ENERGY-MPPT_Simulation-B07836?style=flat-square&logo=mathworks&logoColor=white" /></a><br/>
       <sub>2024 · MATLAB / Simulink</sub><br/>
       光伏最大功率点跟踪与全年仿真。
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="middle">
+    <td width="50%" align="center" valign="top">
       <a href="https://www.lyc6.com/projects/machikoro/"><img src="https://img.shields.io/badge/SOFTWARE-MachiKoro-7256A8?style=flat-square&logo=cplusplus&logoColor=white" /></a><br/>
       <sub>2022 · C++14</sub><br/>
       面向对象设计与桌游 AI。
