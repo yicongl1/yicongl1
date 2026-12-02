@@ -5,16 +5,16 @@
 <text x="1068" y="36" text-anchor="end" fill="#A8CBB4" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="13" letter-spacing="1">仓库语言分布</text>
 <path d="M32 49 H1068" stroke="#86D6A9" stroke-opacity="0.65" stroke-width="2"/>
 <rect x="32" y="58" width="1036" height="9" rx="4.5" fill="#355B45"/>
-<rect x="32.00" y="58" width="960.95" height="9" fill="#00E676"/>
-<rect x="992.95" y="58" width="66.41" height="9" fill="#FF6B35"/>
-<rect x="1059.36" y="58" width="2.39" height="9" fill="#4DA3FF"/>
-<rect x="1061.75" y="58" width="2.26" height="9" fill="#B388FF"/>
+<rect x="32.00" y="58" width="960.91" height="9" fill="#00E676"/>
+<rect x="992.91" y="58" width="66.41" height="9" fill="#FF6B35"/>
+<rect x="1059.31" y="58" width="2.39" height="9" fill="#4DA3FF"/>
+<rect x="1061.70" y="58" width="2.31" height="9" fill="#B388FF"/>
 <rect x="1064.01" y="58" width="1.62" height="9" fill="#FFD166"/>
 <rect x="1065.63" y="58" width="0.52" height="9" fill="#EF476F"/>
 <rect x="1066.15" y="58" width="0.49" height="9" fill="#06D6A0"/>
 <rect x="1066.64" y="58" width="0.48" height="9" fill="#9B5DE5"/>
 <circle cx="39" cy="107" r="6" fill="#00E676"/>
-<text x="54" y="112" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19">HTML  92.76%</text>
+<text x="54" y="112" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19">HTML  92.75%</text>
 <circle cx="306" cy="107" r="6" fill="#FF6B35"/>
 <text x="321" y="112" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19">Jupyter Notebook  6.41%</text>
 <circle cx="573" cy="107" r="6" fill="#4DA3FF"/>
@@ -29,5 +29,4 @@
 <text x="588" y="154" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19">CSS  0.05%</text>
 <circle cx="840" cy="149" r="6" fill="#9B5DE5"/>
 <text x="855" y="154" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19">C#  0.05%</text>
-
 </svg>
