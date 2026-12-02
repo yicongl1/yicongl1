@@ -5,31 +5,31 @@
   </a>
 </div>
 
-<div align="center"><a href="https://www.lyc6.com/"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-about.svg?v=2" width="100%" alt="关于我" /></a></div>
+<div align="center"><a href="https://www.lyc6.com/"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-about.svg?v=3" width="100%" alt="关于我" /></a></div>
 
-<div align="center"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-now.svg?v=2" width="100%" alt="近期动态" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-now.svg?v=3" width="100%" alt="近期动态" /></div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-github-data.svg?v=2" width="100%" alt="GitHub 数据" />
+  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-github-data.svg?v=3" width="100%" alt="数据概览" />
 </div>
 
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/yicongl1">
-        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-stats.svg?v=4" width="100%" height="195" alt="GitHub 统计" />
+        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-stats.svg?v=5" width="100%" height="195" alt="GitHub 统计" />
       </a>
     </td>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/yicongl1">
-        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-streak.svg?v=4" width="100%" height="195" alt="连续贡献统计" />
+        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-streak.svg?v=5" width="100%" height="195" alt="连续贡献统计" />
       </a>
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
       <a href="https://github.com/yicongl1">
-        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-languages.svg?v=4" width="100%" alt="常用语言分布" />
+        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-languages.svg?v=5" width="100%" alt="常用语言分布" />
       </a>
     </td>
   </tr>
@@ -74,45 +74,44 @@
 
 <h2 align="center">精选项目</h2>
 
-<table width="100%" align="center">
+<table width="100%" align="center" cellpadding="8" cellspacing="0">
   <tr>
     <td width="50%" align="center" valign="top" bgcolor="#EEF5F0">
-      <h3><a href="https://www.lyc6.com/projects/personal-website/">个人网站与数字工具</a></h3>
+      <a href="https://www.lyc6.com/projects/personal-website/"><img src="https://img.shields.io/badge/个人项目-个人网站与数字工具-397B70?style=for-the-badge&logo=googlechrome&logoColor=white" alt="个人网站与数字工具" /></a><br/>
       <strong>2024 至今 · Hugo / JavaScript</strong><br/>
       <p>三语个人网站、数据驱动页面与简历生成器。</p>
     </td>
     <td width="50%" align="center" valign="top" bgcolor="#EEF5F0">
-      <h3><a href="https://www.lyc6.com/projects/dunkerque-heatwave/">敦刻尔克城市热浪分析</a></h3>
+      <a href="https://www.lyc6.com/projects/dunkerque-heatwave/"><img src="https://img.shields.io/badge/地理信息-敦刻尔克热浪分析-397B70?style=for-the-badge&logo=esri&logoColor=white" alt="敦刻尔克城市热浪分析" /></a><br/>
       <strong>2023 · GIS / ArcGIS</strong><br/>
       <p>城市热浪敏感性与空间分析。</p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top" bgcolor="#F1F4F8">
-      <h3><a href="https://www.lyc6.com/projects/bordeaux-airbnb/">波尔多 Airbnb 数据分析</a></h3>
+      <a href="https://www.lyc6.com/projects/bordeaux-airbnb/"><img src="https://img.shields.io/badge/数据分析-波尔多房源分析-4776A8?style=for-the-badge&logo=python&logoColor=white" alt="波尔多 Airbnb 数据分析" /></a><br/>
       <strong>2024 · Python / 数据科学</strong><br/>
       <p>数据探索、空间分析与房价预测。</p>
     </td>
     <td width="50%" align="center" valign="top" bgcolor="#F1F4F8">
-      <h3><a href="https://www.lyc6.com/projects/mppt-direct/">光伏最大功率点跟踪仿真</a></h3>
+      <a href="https://www.lyc6.com/projects/mppt-direct/"><img src="https://img.shields.io/badge/能源仿真-光伏跟踪仿真-B07836?style=for-the-badge&logo=mathworks&logoColor=white" alt="光伏最大功率点跟踪仿真" /></a><br/>
       <strong>2024 · MATLAB / Simulink</strong><br/>
       <p>光伏最大功率点跟踪与全年仿真。</p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top" bgcolor="#F3F0F8">
-      <h3><a href="https://www.lyc6.com/projects/machikoro/">MachiKoro 桌游程序</a></h3>
+      <a href="https://www.lyc6.com/projects/machikoro/"><img src="https://img.shields.io/badge/软件开发-桌游程序-7256A8?style=for-the-badge&logo=cplusplus&logoColor=white" alt="MachiKoro 桌游程序" /></a><br/>
       <strong>2022 · C++14</strong><br/>
       <p>面向对象设计与桌游人工智能。</p>
     </td>
     <td width="50%" align="center" valign="top" bgcolor="#F3F0F8">
-      <h3><a href="https://www.lyc6.com/competitions/drone/">无人机自主配送</a></h3>
+      <a href="https://www.lyc6.com/competitions/drone/"><img src="https://img.shields.io/badge/机器人-无人机自主配送-4776A8?style=for-the-badge&logo=ros&logoColor=white" alt="无人机自主配送" /></a><br/>
       <strong>2022 · PX4 / ROS / Jetson Nano</strong><br/>
       <p>自主飞行、目标识别与任务流程。</p>
     </td>
   </tr>
 </table>
-
 ---
 
 <h2 align="center">联系与社交</h2>
