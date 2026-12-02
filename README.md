@@ -15,21 +15,21 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="middle">
       <a href="https://github.com/yicongl1">
         <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-stats.svg" width="100%" alt="GitHub 统计" />
       </a>
     </td>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="middle">
       <a href="https://github.com/yicongl1">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yicongl1&layout=compact&hide_border=true&bg_color=020A07&title_color=00E676&text_color=C9F7D5&langs_count=8" width="100%" alt="常用语言分布" />
+        <img src="https://streak-stats.demolab.com?user=yicongl1&theme=dark&hide_border=true&background=020A07&ring=00E676&fire=00E676&currStreakLabel=00E676&sideLabels=C9F7D5&dates=83C99D" width="100%" alt="GitHub 连续贡献统计" />
       </a>
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
       <a href="https://github.com/yicongl1">
-        <img src="https://streak-stats.demolab.com?user=yicongl1&theme=dark&hide_border=true&background=020A07&ring=00E676&fire=00E676&currStreakLabel=00E676&sideLabels=C9F7D5&dates=83C99D" width="100%" alt="GitHub 连续贡献统计" />
+        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-languages.svg" width="100%" alt="常用语言分布" />
       </a>
     </td>
   </tr>
