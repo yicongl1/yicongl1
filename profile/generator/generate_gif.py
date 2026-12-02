@@ -29,9 +29,8 @@ for i in range(COLS):
     streams.append({
         "x": int(i * CELL + CELL * .16),
         "start": rng.uniform(-H, H),
-        "speed": rng.uniform(125, 250),
+        "cycles": rng.choice([1, 1, 2, 2, 3]),
         "length": rng.randint(12, 30),
-        "phase": rng.randrange(100000),
         "glyphs": [rng.choice(glyphs) for _ in range(42)]
     })
 
@@ -64,11 +63,13 @@ for frame_no in range(N):
     rd = ImageDraw.Draw(rain)
 
     for s in streams:
-        head = (s["start"] + s["speed"] * t) % (H + s["length"] * 23) - s["length"] * 23
+        travel = H + s["length"] * 23
+        head = (s["start"] + travel * s["cycles"] * frame_no / N) % travel - s["length"] * 23
         for j in range(s["length"]):
             y = head - j * 23
             if -28 < y < H + 20:
-                glyph = s["glyphs"][(j + frame_no // 8) % len(s["glyphs"])]
+                glyph_shift = (frame_no * len(s["glyphs"])) // N
+                glyph = s["glyphs"][(j + glyph_shift) % len(s["glyphs"])]
                 fade = 1 - j / s["length"]
                 alpha = int(22 + 205 * fade)
                 if j == 0:
