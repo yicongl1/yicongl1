@@ -4,33 +4,33 @@
     <a href="https://www.lyc6.com/" title="访问个人网站"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/profile/profile-animated.gif?v=8" width="100%" alt="个人主页" /></a>
   </td></tr>
   <tr><td align="center" cellpadding="0">
-    <a href="https://www.lyc6.com/"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-about.svg?v=3" width="100%" alt="关于我" /></a>
+    <a href="https://www.lyc6.com/"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-about.svg?v=4" width="100%" alt="关于我" /></a>
   </td></tr>
   <tr><td align="center" cellpadding="0">
     <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-now.svg?v=3" width="100%" alt="近期动态" />
   </td></tr>
-  <tr><td align="center" cellpadding="0">
-    <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-github-data.svg?v=3" width="100%" alt="数据概览" />
-  </td></tr>
 </table>
 
-<table width="100%">
+<table width="100%" cellpadding="0" cellspacing="0">
+  <tr><td colspan="2" align="center" cellpadding="0">
+    <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-github-data.svg?v=4" width="100%" alt="GitHub 数据" />
+  </td></tr>
   <tr>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/yicongl1">
-        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-stats.svg?v=5" width="100%" height="195" alt="GitHub 统计" />
+        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-stats.svg?v=6" width="100%" height="195" alt="GitHub 统计" />
       </a>
     </td>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/yicongl1">
-        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-streak.svg?v=5" width="100%" height="195" alt="连续贡献统计" />
+        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-streak.svg?v=6" width="100%" height="195" alt="连续贡献统计" />
       </a>
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
       <a href="https://github.com/yicongl1">
-        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-languages.svg?v=5" width="100%" alt="常用语言分布" />
+        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-languages.svg?v=6" width="100%" alt="常用语言分布" />
       </a>
     </td>
   </tr>
