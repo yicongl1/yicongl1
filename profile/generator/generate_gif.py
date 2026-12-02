@@ -17,11 +17,11 @@ FONT_PATH = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 BOLD_PATH = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 CJK_PATH = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
 CJK_BOLD_PATH = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
-RAIN_FONT = ImageFont.truetype(FONT_PATH, 19)
-SMALL = ImageFont.truetype(CJK_PATH, 19)
-LABEL = ImageFont.truetype(CJK_PATH, 27)
-NAME = ImageFont.truetype(BOLD_PATH, 112)
-SUB = ImageFont.truetype(CJK_BOLD_PATH, 27)
+RAIN_FONT = ImageFont.truetype(FONT_PATH, 16)
+SMALL = ImageFont.truetype(CJK_PATH, 16)
+LABEL = ImageFont.truetype(CJK_PATH, 21)
+NAME = ImageFont.truetype(BOLD_PATH, 82)
+SUB = ImageFont.truetype(CJK_BOLD_PATH, 21)
 OUT = os.path.join(ROOT, "profile-animated.gif")
 
 rng = random.Random(20261128)
@@ -104,7 +104,7 @@ for frame_no in range(N):
     frames.append(frame.convert("RGB"))
 
 # Shared palette prevents color pumping between frames.
-palette = frames[0].quantize(colors=128, method=Image.Quantize.MEDIANCUT)
+palette = frames[0].quantize(colors=96, method=Image.Quantize.MEDIANCUT)
 frames = [im.quantize(palette=palette, dither=Image.Dither.NONE) for im in frames]
 frames[0].save(OUT, save_all=True, append_images=frames[1:], duration=DURATION_MS,
                loop=0, optimize=True, disposal=2)
