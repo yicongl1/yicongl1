@@ -17,7 +17,7 @@
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/yicongl1">
-        <img src="https://github-readme-stats.vercel.app/api?username=yicongl1&show_icons=true&hide_border=true&bg_color=020A07&title_color=00E676&icon_color=00E676&text_color=C9F7D5&ring_color=00E676&include_all_commits=true" width="100%" alt="GitHub 统计" />
+        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-stats.svg" width="100%" alt="GitHub 统计" />
       </a>
     </td>
     <td width="50%" align="center">
