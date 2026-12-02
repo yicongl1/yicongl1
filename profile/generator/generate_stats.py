@@ -88,6 +88,7 @@ p = card_start(1100, 190, "常用编程语言")
 p += [
     f'<text x="32" y="38" fill="{GREEN}" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="700">常用编程语言</text>',
     f'<text x="1068" y="36" text-anchor="end" fill="{MUTED}" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="13" letter-spacing="1">仓库语言分布</text>',
+    '<path d="M32 49 H1068" stroke="#86D6A9" stroke-opacity="0.45"/>',
     '<rect x="32" y="58" width="1036" height="9" rx="4.5" fill="#355B45"/>',
 ]
 cursor = 32
@@ -100,7 +101,7 @@ for i, (name, size) in enumerate(ranked):
     x, y = 32 + col * 267, 112 + row * 42
     p.append(f'<circle cx="{x+7}" cy="{y-5}" r="6" fill="{COLORS[i]}"/>')
     p.append(f'<text x="{x+22}" y="{y}" fill="{TEXT}" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19">{escape(name)}  {size/grand*100:.2f}%</text>')
-p.append(f'<text x="1068" y="176" text-anchor="end" fill="#5E9B78" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="11">每日自动更新 · 前八项</text>')
+
 write_svg("assets/github-languages.svg", p)
 
 # 3. Contribution totals and streak, sourced from GitHub GraphQL.
