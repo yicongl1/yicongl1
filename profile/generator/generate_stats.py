@@ -10,11 +10,11 @@ from xml.sax.saxutils import escape
 USERNAME = "yicongl1"
 API = "https://api.github.com"
 TOKEN = os.environ["GITHUB_TOKEN"]
-BG = "#020A07"
-GREEN = "#00E676"
-TEXT = "#C9F7D5"
-MUTED = "#83C99D"
-BORDER = "#12452D"
+BG = "#14231C"
+GREEN = "#86D6A9"
+TEXT = "#DCEBE1"
+MUTED = "#A8CBB4"
+BORDER = "#3B6650"
 COLORS = ["#00E676", "#FF6B35", "#4DA3FF", "#B388FF", "#FFD166", "#EF476F", "#06D6A0", "#9B5DE5"]
 
 def request(url, data=None):
@@ -66,12 +66,12 @@ p = card_start(495, 195, "GitHub statistics")
 p += [
     f'<text x="25" y="34" fill="{GREEN}" font-family="Arial,sans-serif" font-size="19" font-weight="700">GitHub Statistics</text>',
     f'<text x="470" y="33" text-anchor="end" fill="{MUTED}" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.5">LYC6 / LIVE DATA</text>',
-    f'<path d="M25 49 H470" stroke="#145A38"/>',
+    f'<path d="M25 49 H470" stroke="#355B45"/>',
 ]
 for (label, value), (x, y) in zip(metrics, [(25,82),(260,82),(25,150),(260,150)]):
     p.append(f'<text x="{x}" y="{y}" fill="{TEXT}" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">{escape(label)}</text>')
     p.append(f'<text x="{x}" y="{y+31}" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="25" font-weight="700">{escape(value)}</text>')
-p.append(f'<text x="470" y="181" text-anchor="end" fill="#5E9B78" font-family="Arial,sans-serif" font-size="9">AUTO-UPDATED DAILY</text>')
+p.append(f'<text x="470" y="181" text-anchor="end" fill="#789E86" font-family="Arial,sans-serif" font-size="9">AUTO-UPDATED DAILY</text>')
 write_svg("assets/github-stats.svg", p)
 
 # 2. Language distribution from GitHub's repository language API.
@@ -89,7 +89,7 @@ p = card_start(1100, 190, "Most used programming languages")
 p += [
     f'<text x="32" y="38" fill="{GREEN}" font-family="Arial,sans-serif" font-size="23" font-weight="700">Most Used Languages</text>',
     f'<text x="1068" y="36" text-anchor="end" fill="{MUTED}" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">LYC6 / REPOSITORY DATA</text>',
-    '<rect x="32" y="58" width="1036" height="9" rx="4.5" fill="#123B28"/>',
+    '<rect x="32" y="58" width="1036" height="9" rx="4.5" fill="#355B45"/>',
 ]
 cursor = 32
 for i, (name, size) in enumerate(ranked):
