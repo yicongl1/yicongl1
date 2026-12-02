@@ -13,10 +13,10 @@
     ]
   },
   "animation": {
-    "width": 1920,
-    "height": 1000,
-    "fps": 24,
-    "duration_seconds": 8,
-    "columns": 104
+    "width": 1440,
+    "height": 750,
+    "fps": 12,
+    "duration_seconds": 6,
+    "columns": 80
   }
 }
