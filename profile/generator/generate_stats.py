@@ -147,21 +147,21 @@ while counts.get(cursor_day, 0) > 0:
     streak += 1
     cursor_day -= timedelta(days=1)
 total = calendar["totalContributions"]
-p = card_start(1100, 250, "GitHub contributions and streak")
+p = card_start(495, 195, "GitHub contributions and streak")
 p += [
-    f'<text x="32" y="38" fill="{GREEN}" font-family="Arial,sans-serif" font-size="22" font-weight="700">Contribution Activity</text>',
-    f'<text x="1068" y="36" text-anchor="end" fill="{MUTED}" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">LYC6 / LAST 365 DAYS</text>',
-    '<path d="M366 65 V215 M734 65 V215" stroke="#A8B5AE" stroke-width="1"/>',
-    f'<text x="183" y="125" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="48" font-weight="700">{total:,}</text>',
-    f'<text x="183" y="158" text-anchor="middle" fill="{TEXT}" font-family="Arial,sans-serif" font-size="19">Total Contributions</text>',
-    f'<text x="550" y="125" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="48" font-weight="700">{streak}</text>',
-    f'<text x="550" y="158" text-anchor="middle" fill="{GREEN}" font-family="Arial,sans-serif" font-size="19" font-weight="700">Current Streak</text>',
-    f'<text x="917" y="125" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="48" font-weight="700">{longest}</text>',
-    f'<text x="917" y="158" text-anchor="middle" fill="{TEXT}" font-family="Arial,sans-serif" font-size="19">Longest Streak</text>',
-    f'<text x="183" y="190" text-anchor="middle" fill="{MUTED}" font-family="Arial,sans-serif" font-size="13">{start.strftime("%b %d, %Y")} – {today.strftime("%b %d, %Y")}</text>',
-    f'<text x="550" y="190" text-anchor="middle" fill="{MUTED}" font-family="Arial,sans-serif" font-size="13">Consecutive contribution days</text>',
-    f'<text x="917" y="190" text-anchor="middle" fill="{MUTED}" font-family="Arial,sans-serif" font-size="13">Within the last 365 days</text>',
-    f'<text x="1068" y="231" text-anchor="end" fill="#5E9B78" font-family="Arial,sans-serif" font-size="9">AUTO-UPDATED DAILY</text>',
+    f'<text x="25" y="34" fill="{GREEN}" font-family="Arial,sans-serif" font-size="18" font-weight="700">Contribution Activity</text>',
+    f'<text x="470" y="33" text-anchor="end" fill="{MUTED}" font-family="Arial,sans-serif" font-size="8" letter-spacing="1">LYC6 / 365 DAYS</text>',
+    '<path d="M165 58 V165 M330 58 V165" stroke="#A8B5AE" stroke-width="1"/>',
+    f'<text x="82" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="29" font-weight="700">{total:,}</text>',
+    f'<text x="82" y="126" text-anchor="middle" fill="{TEXT}" font-family="Arial,sans-serif" font-size="10">Total Contributions</text>',
+    f'<text x="247" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="29" font-weight="700">{streak}</text>',
+    f'<text x="247" y="126" text-anchor="middle" fill="{GREEN}" font-family="Arial,sans-serif" font-size="10" font-weight="700">Current Streak</text>',
+    f'<text x="412" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="29" font-weight="700">{longest}</text>',
+    f'<text x="412" y="126" text-anchor="middle" fill="{TEXT}" font-family="Arial,sans-serif" font-size="10">Longest Streak</text>',
+    f'<text x="82" y="148" text-anchor="middle" fill="{MUTED}" font-family="Arial,sans-serif" font-size="8">{start.strftime("%b %d, %Y")} – {today.strftime("%b %d, %Y")}</text>',
+    f'<text x="247" y="148" text-anchor="middle" fill="{MUTED}" font-family="Arial,sans-serif" font-size="8">Consecutive days</text>',
+    f'<text x="412" y="148" text-anchor="middle" fill="{MUTED}" font-family="Arial,sans-serif" font-size="8">Last 365 days</text>',
+    f'<text x="470" y="181" text-anchor="end" fill="#5E9B78" font-family="Arial,sans-serif" font-size="8">AUTO-UPDATED DAILY</text>',
 ]
 write_svg("assets/github-streak.svg", p)
 print("Generated all three GitHub profile cards successfully.")
