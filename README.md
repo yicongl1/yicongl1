@@ -30,7 +30,7 @@
   <tr>
     <td colspan="2" align="center">
       <a href="https://github.com/yicongl1">
-        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-languages.svg?v=7" width="100%" alt="常用语言分布" />
+        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-languages.svg?v=8" width="100%" alt="常用语言分布" />
       </a>
     </td>
   </tr>
