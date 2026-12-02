@@ -3,7 +3,7 @@
 <rect x="1" y="1" width="1098" height="188" rx="11" fill="none" stroke="#3B6650"/>
 <text x="32" y="38" fill="#86D6A9" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="700">常用编程语言</text>
 <text x="1068" y="36" text-anchor="end" fill="#A8CBB4" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="13" letter-spacing="1">仓库语言分布</text>
-<path d="M32 49 H1068" stroke="#86D6A9" stroke-opacity="0.45"/>
+<path d="M32 49 H1068" stroke="#86D6A9" stroke-opacity="0.65" stroke-width="2"/>
 <rect x="32" y="58" width="1036" height="9" rx="4.5" fill="#355B45"/>
 <rect x="32.00" y="58" width="960.95" height="9" fill="#00E676"/>
 <rect x="992.95" y="58" width="66.41" height="9" fill="#FF6B35"/>
