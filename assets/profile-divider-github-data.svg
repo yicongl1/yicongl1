@@ -2,7 +2,7 @@
 <rect width="1200" height="66" rx="14" fill="#172820"/>
 <rect x="1" y="1" width="1198" height="64" rx="13" fill="none" stroke="#3B6650"/>
 <circle cx="30" cy="33" r="4" fill="#86D6A9"/>
-<text x="52" y="40" fill="#E2F2E7" font-family="Arial,sans-serif" font-size="27" letter-spacing="2">GitHub 数据</text>
-<text x="1160" y="37" text-anchor="end" fill="#A8CBB4" font-family="Arial,sans-serif" font-size="16" letter-spacing="1">数据概览</text>
+<text x="52" y="40" fill="#E2F2E7" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="27" letter-spacing="2">GitHub 数据</text>
+<text x="1160" y="37" text-anchor="end" fill="#A8CBB4" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="16" letter-spacing="1">每天中午12点自动更新</text>
 <path d="M52 51 H1148" stroke="#355B45" stroke-width="1"/>
 </svg>
