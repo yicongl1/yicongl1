@@ -1,109 +1,167 @@
 #!/usr/bin/env python3
-"""Generate self-hosted GitHub profile stats and language cards."""
+"""Build all three self-hosted LYC6 GitHub profile cards."""
 import json
 import os
 import urllib.request
 from collections import defaultdict
+from datetime import date, datetime, timedelta, timezone
 from xml.sax.saxutils import escape
 
 USERNAME = "yicongl1"
 API = "https://api.github.com"
-TOKEN = os.environ.get("GITHUB_TOKEN", "")
+TOKEN = os.environ["GITHUB_TOKEN"]
+BG = "#020A07"
+GREEN = "#00E676"
+TEXT = "#C9F7D5"
+MUTED = "#83C99D"
+BORDER = "#12452D"
 COLORS = ["#00E676", "#FF6B35", "#4DA3FF", "#B388FF", "#FFD166", "#EF476F", "#06D6A0", "#9B5DE5"]
 
-def api_get(url):
+def request(url, data=None):
+    body = json.dumps(data).encode() if data is not None else None
     headers = {
         "Accept": "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
         "User-Agent": "lyc6-profile-stats",
     }
-    if TOKEN:
-        headers["Authorization"] = f"Bearer {TOKEN}"
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=30) as response:
+    if body is not None:
+        headers["Content-Type"] = "application/json"
+    headers["Authorization"] = f"Bearer {TOKEN}"
+    req = urllib.request.Request(url, data=body, headers=headers)
+    with urllib.request.urlopen(req, timeout=40) as response:
         return json.loads(response.read().decode("utf-8"))
 
-user = api_get(f"{API}/users/{USERNAME}")
-repos = []
-page = 1
+def card_start(width, height, label):
+    return [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{escape(label)}">',
+        f'<rect width="{width}" height="{height}" rx="12" fill="{BG}"/>',
+        f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="11" fill="none" stroke="{BORDER}"/>',
+    ]
+
+def write_svg(path, parts):
+    parts.append("</svg>")
+    os.makedirs("assets", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(parts) + "\n")
+
+# 1. Repository / account statistics.
+user = request(f"{API}/users/{USERNAME}")
+repos, page = [], 1
 while True:
-    batch = api_get(f"{API}/users/{USERNAME}/repos?type=owner&per_page=100&page={page}&sort=updated")
+    batch = request(f"{API}/users/{USERNAME}/repos?type=owner&per_page=100&page={page}&sort=updated")
     if not batch:
         break
     repos.extend(batch)
     if len(batch) < 100:
         break
     page += 1
-
-active_repos = [r for r in repos if not r.get("archived", False)]
-stars = sum(r.get("stargazers_count", 0) for r in active_repos)
-forks = sum(r.get("forks_count", 0) for r in active_repos)
+active = [r for r in repos if not r.get("archived", False)]
 metrics = [
     ("PUBLIC REPOSITORIES", f'{user.get("public_repos", len(repos)):,}'),
-    ("TOTAL STARS", f"{stars:,}"),
-    ("TOTAL FORKS", f"{forks:,}"),
+    ("TOTAL STARS", f'{sum(r.get("stargazers_count", 0) for r in active):,}'),
+    ("TOTAL FORKS", f'{sum(r.get("forks_count", 0) for r in active):,}'),
     ("FOLLOWERS", f'{user.get("followers", 0):,}'),
 ]
-
-# Compact 2x2 card for the upper-left slot.
-parts = [
-    '<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub statistics">',
-    '<rect width="495" height="195" rx="12" fill="#020A07"/>',
-    '<rect x="1" y="1" width="493" height="193" rx="11" fill="none" stroke="#12452D"/>',
-    '<text x="25" y="34" fill="#00E676" font-family="Arial,sans-serif" font-size="19" font-weight="700">GitHub Statistics</text>',
-    '<text x="470" y="33" text-anchor="end" fill="#83C99D" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.5">LYC6 / LIVE DATA</text>',
-    '<path d="M25 49 H470" stroke="#145A38"/>',
+p = card_start(495, 195, "GitHub statistics")
+p += [
+    f'<text x="25" y="34" fill="{GREEN}" font-family="Arial,sans-serif" font-size="19" font-weight="700">GitHub Statistics</text>',
+    f'<text x="470" y="33" text-anchor="end" fill="{MUTED}" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.5">LYC6 / LIVE DATA</text>',
+    f'<path d="M25 49 H470" stroke="#145A38"/>',
 ]
-cells = [(25, 82), (260, 82), (25, 150), (260, 150)]
-for (label, value), (x, y) in zip(metrics, cells):
-    parts.append(f'<text x="{x}" y="{y}" fill="#C9F7D5" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">{escape(label)}</text>')
-    parts.append(f'<text x="{x}" y="{y+31}" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="25" font-weight="700">{escape(value)}</text>')
-parts += [
-    '<text x="470" y="181" text-anchor="end" fill="#5E9B78" font-family="Arial,sans-serif" font-size="9">AUTO-UPDATED DAILY</text>',
-    '</svg>',
-]
-os.makedirs("assets", exist_ok=True)
-with open("assets/github-stats.svg", "w", encoding="utf-8") as f:
-    f.write("\n".join(parts) + "\n")
+for (label, value), (x, y) in zip(metrics, [(25,82),(260,82),(25,150),(260,150)]):
+    p.append(f'<text x="{x}" y="{y}" fill="{TEXT}" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">{escape(label)}</text>')
+    p.append(f'<text x="{x}" y="{y+31}" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="25" font-weight="700">{escape(value)}</text>')
+p.append(f'<text x="470" y="181" text-anchor="end" fill="#5E9B78" font-family="Arial,sans-serif" font-size="9">AUTO-UPDATED DAILY</text>')
+write_svg("assets/github-stats.svg", p)
 
-# Aggregate language bytes across public, non-archived repositories.
+# 2. Language distribution from GitHub's repository language API.
 totals = defaultdict(int)
-for repo in active_repos:
+for repo in active:
     if repo.get("private"):
         continue
-    langs = api_get(repo["languages_url"])
-    for name, size in langs.items():
+    for name, size in request(repo["languages_url"]).items():
         totals[name] += size
-
 ranked = sorted(totals.items(), key=lambda item: item[1], reverse=True)[:8]
-grand_total = sum(totals.values()) or 1
-width, height = 1100, 190
-parts = [
-    f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Most used programming languages">',
-    '<rect width="1100" height="190" rx="12" fill="#020A07"/>',
-    '<rect x="1" y="1" width="1098" height="188" rx="11" fill="none" stroke="#12452D"/>',
-    '<text x="32" y="38" fill="#00E676" font-family="Arial,sans-serif" font-size="23" font-weight="700">Most Used Languages</text>',
-    '<text x="1068" y="36" text-anchor="end" fill="#83C99D" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">LYC6 / REPOSITORY DATA</text>',
+if not ranked:
+    raise RuntimeError("GitHub returned no language data; refusing to publish an empty languages card.")
+grand = sum(totals.values())
+p = card_start(1100, 190, "Most used programming languages")
+p += [
+    f'<text x="32" y="38" fill="{GREEN}" font-family="Arial,sans-serif" font-size="23" font-weight="700">Most Used Languages</text>',
+    f'<text x="1068" y="36" text-anchor="end" fill="{MUTED}" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">LYC6 / REPOSITORY DATA</text>',
+    '<rect x="32" y="58" width="1036" height="9" rx="4.5" fill="#123B28"/>',
 ]
-bar_x, bar_y, bar_w = 32, 58, 1036
-parts.append(f'<rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="9" rx="4.5" fill="#123B28"/>')
-cursor = bar_x
+cursor = 32
 for i, (name, size) in enumerate(ranked):
-    segment = bar_w * size / grand_total
-    parts.append(f'<rect x="{cursor:.2f}" y="{bar_y}" width="{max(segment, 1):.2f}" height="9" fill="{COLORS[i % len(COLORS)]}"/>')
+    segment = 1036 * size / grand
+    p.append(f'<rect x="{cursor:.2f}" y="58" width="{segment:.2f}" height="9" fill="{COLORS[i]}"/>')
     cursor += segment
-
 for i, (name, size) in enumerate(ranked):
     col, row = i % 4, i // 4
-    x = 32 + col * 267
-    y = 112 + row * 42
-    pct = size / grand_total * 100
-    color = COLORS[i % len(COLORS)]
-    parts.append(f'<circle cx="{x+7}" cy="{y-5}" r="6" fill="{color}"/>')
-    parts.append(f'<text x="{x+22}" y="{y}" fill="#C9F7D5" font-family="Arial,sans-serif" font-size="16">{escape(name)}  {pct:.2f}%</text>')
-parts.append('<text x="1068" y="176" text-anchor="end" fill="#5E9B78" font-family="Arial,sans-serif" font-size="9">AUTO-UPDATED DAILY · TOP 8</text>')
-parts.append('</svg>')
-with open("assets/github-languages.svg", "w", encoding="utf-8") as f:
-    f.write("\n".join(parts) + "\n")
+    x, y = 32 + col * 267, 112 + row * 42
+    p.append(f'<circle cx="{x+7}" cy="{y-5}" r="6" fill="{COLORS[i]}"/>')
+    p.append(f'<text x="{x+22}" y="{y}" fill="{TEXT}" font-family="Arial,sans-serif" font-size="16">{escape(name)}  {size/grand*100:.2f}%</text>')
+p.append(f'<text x="1068" y="176" text-anchor="end" fill="#5E9B78" font-family="Arial,sans-serif" font-size="9">AUTO-UPDATED DAILY · TOP 8</text>')
+write_svg("assets/github-languages.svg", p)
 
-print(f"Generated stats and languages cards; languages={len(ranked)}")
+# 3. Contribution totals and streak, sourced from GitHub GraphQL.
+today = datetime.now(timezone.utc).date()
+start = today - timedelta(days=364)
+query = """
+query($login: String!, $from: DateTime!, $to: DateTime!) {
+  user(login: $login) {
+    contributionsCollection(from: $from, to: $to) {
+      contributionCalendar {
+        totalContributions
+        weeks { contributionDays { date contributionCount } }
+      }
+    }
+  }
+}
+"""
+result = request("https://api.github.com/graphql", {
+    "query": query,
+    "variables": {
+        "login": USERNAME,
+        "from": f"{start.isoformat()}T00:00:00Z",
+        "to": f"{today.isoformat()}T23:59:59Z",
+    },
+})
+if result.get("errors"):
+    raise RuntimeError("GitHub GraphQL contribution query failed: " + json.dumps(result["errors"]))
+calendar = result["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+days = [d for week in calendar["weeks"] for d in week["contributionDays"]]
+counts = {date.fromisoformat(d["date"]): d["contributionCount"] for d in days}
+longest = current = 0
+for d in sorted(counts):
+    if counts[d] > 0:
+        current += 1
+        longest = max(longest, current)
+    else:
+        current = 0
+# Current streak remains active if the latest contribution was today or yesterday.
+last_day = today if counts.get(today, 0) > 0 else today - timedelta(days=1)
+streak = 0
+cursor_day = last_day
+while counts.get(cursor_day, 0) > 0:
+    streak += 1
+    cursor_day -= timedelta(days=1)
+total = calendar["totalContributions"]
+p = card_start(1100, 250, "GitHub contributions and streak")
+p += [
+    f'<text x="32" y="38" fill="{GREEN}" font-family="Arial,sans-serif" font-size="22" font-weight="700">Contribution Activity</text>',
+    f'<text x="1068" y="36" text-anchor="end" fill="{MUTED}" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">LYC6 / LAST 365 DAYS</text>',
+    '<path d="M366 65 V215 M734 65 V215" stroke="#A8B5AE" stroke-width="1"/>',
+    f'<text x="183" y="125" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="48" font-weight="700">{total:,}</text>',
+    f'<text x="183" y="158" text-anchor="middle" fill="{TEXT}" font-family="Arial,sans-serif" font-size="19">Total Contributions</text>',
+    f'<text x="550" y="125" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="48" font-weight="700">{streak}</text>',
+    f'<text x="550" y="158" text-anchor="middle" fill="{GREEN}" font-family="Arial,sans-serif" font-size="19" font-weight="700">Current Streak</text>',
+    f'<text x="917" y="125" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="48" font-weight="700">{longest}</text>',
+    f'<text x="917" y="158" text-anchor="middle" fill="{TEXT}" font-family="Arial,sans-serif" font-size="19">Longest Streak</text>',
+    f'<text x="183" y="190" text-anchor="middle" fill="{MUTED}" font-family="Arial,sans-serif" font-size="13">{start.strftime("%b %d, %Y")} – {today.strftime("%b %d, %Y")}</text>',
+    f'<text x="550" y="190" text-anchor="middle" fill="{MUTED}" font-family="Arial,sans-serif" font-size="13">Consecutive contribution days</text>',
+    f'<text x="917" y="190" text-anchor="middle" fill="{MUTED}" font-family="Arial,sans-serif" font-size="13">Within the last 365 days</text>',
+    f'<text x="1068" y="231" text-anchor="end" fill="#5E9B78" font-family="Arial,sans-serif" font-size="9">AUTO-UPDATED DAILY</text>',
+]
+write_svg("assets/github-streak.svg", p)
+print("Generated all three GitHub profile cards successfully.")
