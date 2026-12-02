@@ -88,7 +88,7 @@ p = card_start(1100, 190, "常用编程语言")
 p += [
     f'<text x="32" y="38" fill="{GREEN}" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="700">常用编程语言</text>',
     f'<text x="1068" y="36" text-anchor="end" fill="{MUTED}" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="13" letter-spacing="1">仓库语言分布</text>',
-    '<path d="M32 49 H1068" stroke="#86D6A9" stroke-opacity="0.45"/>',
+    '<path d="M32 49 H1068" stroke="#86D6A9" stroke-opacity="0.65" stroke-width="2"/>',
     '<rect x="32" y="58" width="1036" height="9" rx="4.5" fill="#355B45"/>',
 ]
 cursor = 32
