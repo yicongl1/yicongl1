@@ -17,19 +17,19 @@
   <tr>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/yicongl1">
-        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-stats.svg" width="100%" alt="GitHub 统计" />
+        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-stats.svg?v=2" width="100%" alt="GitHub 统计" />
       </a>
     </td>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/yicongl1">
-        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-streak.svg" width="100%" alt="GitHub 连续贡献统计" />
+        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-streak.svg?v=2" width="100%" alt="GitHub 连续贡献统计" />
       </a>
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
       <a href="https://github.com/yicongl1">
-        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-languages.svg" width="100%" alt="常用语言分布" />
+        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-languages.svg?v=2" width="100%" alt="常用语言分布" />
       </a>
     </td>
   </tr>
