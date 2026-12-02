@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250" role="img" aria-label="GitHub contributions and streak">
+<rect width="1100" height="250" rx="12" fill="#020A07"/>
+<rect x="1" y="1" width="1098" height="248" rx="11" fill="none" stroke="#12452D"/>
+<text x="32" y="38" fill="#00E676" font-family="Arial,sans-serif" font-size="22" font-weight="700">Contribution Activity</text>
+<text x="1068" y="36" text-anchor="end" fill="#83C99D" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">LYC6 / LAST 365 DAYS</text>
+<path d="M366 65 V215 M734 65 V215" stroke="#A8B5AE" stroke-width="1"/>
+<text x="183" y="125" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="48" font-weight="700">612</text>
+<text x="183" y="158" text-anchor="middle" fill="#C9F7D5" font-family="Arial,sans-serif" font-size="19">Total Contributions</text>
+<text x="550" y="125" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="48" font-weight="700">3</text>
+<text x="550" y="158" text-anchor="middle" fill="#00E676" font-family="Arial,sans-serif" font-size="19" font-weight="700">Current Streak</text>
+<text x="917" y="125" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="48" font-weight="700">27</text>
+<text x="917" y="158" text-anchor="middle" fill="#C9F7D5" font-family="Arial,sans-serif" font-size="19">Longest Streak</text>
+<text x="183" y="190" text-anchor="middle" fill="#83C99D" font-family="Arial,sans-serif" font-size="13">Dec 03, 2025 – Dec 02, 2026</text>
+<text x="550" y="190" text-anchor="middle" fill="#83C99D" font-family="Arial,sans-serif" font-size="13">Consecutive contribution days</text>
+<text x="917" y="190" text-anchor="middle" fill="#83C99D" font-family="Arial,sans-serif" font-size="13">Within the last 365 days</text>
+<text x="1068" y="231" text-anchor="end" fill="#5E9B78" font-family="Arial,sans-serif" font-size="9">AUTO-UPDATED DAILY</text>
+</svg>
