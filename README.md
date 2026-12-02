@@ -22,7 +22,7 @@
     </td>
     <td width="50%" align="center" valign="middle">
       <a href="https://github.com/yicongl1">
-        <img src="https://streak-stats.demolab.com?user=yicongl1&theme=dark&hide_border=true&background=020A07&ring=00E676&fire=00E676&currStreakLabel=00E676&sideLabels=C9F7D5&dates=83C99D" width="100%" alt="GitHub 连续贡献统计" />
+        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-streak.svg" width="100%" alt="GitHub 连续贡献统计" />
       </a>
     </td>
   </tr>
