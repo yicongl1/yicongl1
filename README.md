@@ -1,18 +1,18 @@
 <!-- LYC6 / 个人主页 -->
 <div align="center">
-  <a href="https://www.lyc6.com/" title="访问个人网站"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/profile/profile-animated.gif?v=20261202b" width="1440" alt="个人主页" /></a>
+  <a href="https://www.lyc6.com/" title="访问个人网站"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/profile/profile-animated.gif?v=20261202b" width="100%" alt="个人主页" /></a>
 </div>
 
 <div align="center">
-  <a href="https://www.lyc6.com/"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-about-v2.svg?v=20261202b" width="1440" alt="关于我" /></a>
+  <a href="https://www.lyc6.com/"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-about-v2.svg?v=20261202b" width="100%" alt="关于我" /></a>
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-now-v2.svg?v=20261202b" width="1440" alt="近期动态" />
+  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-now-v2.svg?v=20261202b" width="100%" alt="近期动态" />
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-data-header-v2.svg?v=20261202b" width="1440" alt="GitHub 数据" />
+  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-data-header-v2.svg?v=20261202b" width="100%" alt="GitHub 数据" />
 </div>
 
 <div align="center">
