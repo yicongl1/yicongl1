@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub contributions and streak">
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub 贡献统计">
 <rect width="495" height="195" rx="12" fill="#14231C"/>
 <rect x="1" y="1" width="493" height="193" rx="11" fill="none" stroke="#3B6650"/>
-<text x="25" y="34" fill="#86D6A9" font-family="Arial,sans-serif" font-size="18" font-weight="700">Contribution Activity</text>
-<text x="470" y="33" text-anchor="end" fill="#A8CBB4" font-family="Arial,sans-serif" font-size="8" letter-spacing="1">LYC6 / 365 DAYS</text>
+<text x="25" y="34" fill="#86D6A9" font-family="Arial,sans-serif" font-size="22" font-weight="700">贡献活动</text>
+<text x="470" y="33" text-anchor="end" fill="#A8CBB4" font-family="Arial,sans-serif" font-size="11" letter-spacing="0.5">最近一年</text>
 <path d="M165 58 V165 M330 58 V165" stroke="#A8B5AE" stroke-width="1"/>
-<text x="82" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="29" font-weight="700">620</text>
-<text x="82" y="126" text-anchor="middle" fill="#DCEBE1" font-family="Arial,sans-serif" font-size="10">Total Contributions</text>
-<text x="247" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="29" font-weight="700">3</text>
-<text x="247" y="126" text-anchor="middle" fill="#86D6A9" font-family="Arial,sans-serif" font-size="10" font-weight="700">Current Streak</text>
-<text x="412" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="29" font-weight="700">27</text>
-<text x="412" y="126" text-anchor="middle" fill="#DCEBE1" font-family="Arial,sans-serif" font-size="10">Longest Streak</text>
-<text x="82" y="148" text-anchor="middle" fill="#A8CBB4" font-family="Arial,sans-serif" font-size="8">Dec 03, 2025 – Dec 02, 2026</text>
-<text x="247" y="148" text-anchor="middle" fill="#A8CBB4" font-family="Arial,sans-serif" font-size="8">Consecutive days</text>
-<text x="412" y="148" text-anchor="middle" fill="#A8CBB4" font-family="Arial,sans-serif" font-size="8">Last 365 days</text>
-<text x="470" y="181" text-anchor="end" fill="#5E9B78" font-family="Arial,sans-serif" font-size="8">AUTO-UPDATED DAILY</text>
+<text x="82" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="32" font-weight="700">633</text>
+<text x="82" y="126" text-anchor="middle" fill="#DCEBE1" font-family="Arial,sans-serif" font-size="12">总贡献数</text>
+<text x="247" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="32" font-weight="700">3</text>
+<text x="247" y="126" text-anchor="middle" fill="#86D6A9" font-family="Arial,sans-serif" font-size="10" font-weight="700">当前连续贡献</text>
+<text x="412" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="32" font-weight="700">27</text>
+<text x="412" y="126" text-anchor="middle" fill="#DCEBE1" font-family="Arial,sans-serif" font-size="10">最长连续贡献</text>
+<text x="82" y="148" text-anchor="middle" fill="#A8CBB4" font-family="Arial,sans-serif" font-size="10">Dec 03, 2025 – Dec 02, 2026</text>
+<text x="247" y="148" text-anchor="middle" fill="#A8CBB4" font-family="Arial,sans-serif" font-size="8">连续天数</text>
+<text x="412" y="148" text-anchor="middle" fill="#A8CBB4" font-family="Arial,sans-serif" font-size="8">最近一年</text>
+<text x="470" y="181" text-anchor="end" fill="#5E9B78" font-family="Arial,sans-serif" font-size="8">每日自动更新</text>
 </svg>
