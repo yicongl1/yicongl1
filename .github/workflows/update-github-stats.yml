@@ -1,6 +1,11 @@
 name: Update GitHub profile statistics
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "profile/generator/generate_stats.py"
+      - ".github/workflows/update-github-stats.yml"
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
