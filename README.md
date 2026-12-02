@@ -35,30 +35,77 @@
   </tr>
 </table>
 
+---
+
+<h3 align="center">TOOLKIT</h3>
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <strong>DEVELOPMENT</strong><br/>
+      Python · C++ · SQL · Git<br/>
+      Linux · OpenCV · ROS · Hugo
+    </td>
+    <td width="34%" valign="top">
+      <strong>DATA & SPATIAL</strong><br/>
+      ArcGIS · MATLAB · Simulink<br/>
+      Excel · R · AutoCAD
+    </td>
+    <td width="33%" valign="top">
+      <strong>RESEARCH & METHODS</strong><br/>
+      Zotero · Project Management<br/>
+      Scientific Writing · Science Communication
+    </td>
+  </tr>
+</table>
+
+<h3 align="center">SELECTED PROJECTS</h3>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.lyc6.com/projects/personal-website/">Personal Website</a></strong><br/>
+      <sub>2024 – Present · Hugo / JavaScript</sub><br/>
+      三语个人网站、数据驱动页面与简历生成器。
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.lyc6.com/projects/dunkerque-heatwave/">Dunkerque Heatwave</a></strong><br/>
+      <sub>2023 · GIS / ArcGIS</sub><br/>
+      城市热浪敏感性与空间分析。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.lyc6.com/projects/bordeaux-airbnb/">Bordeaux Airbnb</a></strong><br/>
+      <sub>2024 · Python / Data Science</sub><br/>
+      数据探索、空间分析与房价预测。
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.lyc6.com/projects/mppt-direct/">MPPT Simulation</a></strong><br/>
+      <sub>2024 · MATLAB / Simulink</sub><br/>
+      光伏最大功率点跟踪与全年仿真。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.lyc6.com/projects/machikoro/">MachiKoro</a></strong><br/>
+      <sub>2022 · C++14</sub><br/>
+      面向对象设计与桌游 AI。
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.lyc6.com/competitions/drone/">Drone Delivery</a></strong><br/>
+      <sub>2022 · PX4 / ROS / Jetson Nano</sub><br/>
+      自主飞行、目标识别与任务流程。
+    </td>
+  </tr>
+</table>
+
+<h3 align="center">CONNECT</h3>
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-tech.svg" width="100%" alt="技术栈" />
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-355B45?style=flat-square&logo=python&logoColor=white" height="28" /></a>
-  <a href="https://www.arcgis.com/"><img src="https://img.shields.io/badge/ArcGIS-355B45?style=flat-square&logo=esri&logoColor=white" height="28" /></a>
-  <a href="https://jupyter.org/"><img src="https://img.shields.io/badge/Jupyter-355B45?style=flat-square&logo=jupyter&logoColor=white" height="28" /></a>
-  <a href="https://www.microsoft.com/microsoft-365/excel"><img src="https://img.shields.io/badge/Excel-355B45?style=flat-square&logo=microsoftexcel&logoColor=white" height="28" /></a>
-  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-355B45?style=flat-square&logo=git&logoColor=white" height="28" /></a>
-  <a href="https://gohugo.io/"><img src="https://img.shields.io/badge/Hugo-355B45?style=flat-square&logo=hugo&logoColor=white" height="28" /></a>
-</div>
-
-
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-projects.svg" width="100%" alt="项目入口" />
-  <a href="https://github.com/yicongl1/lyc6-ai-manager"><img src="https://img.shields.io/badge/LYC6_AI_Manager-个人网站管理工具-294638?style=flat-square&logo=github&logoColor=white" height="28" /></a>
-  <a href="https://www.lyc6.com/"><img src="https://img.shields.io/badge/LYC6-个人数字生态-294638?style=flat-square&logo=googlechrome&logoColor=white" height="28" /></a>
-  <a href="https://github.com/yicongl1/TN09-BEST-Territorial-Well-Being"><img src="https://img.shields.io/badge/BEST-地域系统与福祉-294638?style=flat-square&logo=github&logoColor=white" height="28" /></a>
-  <a href="https://github.com/yicongl1/Dunkerque-Heatwave-Sensitivity"><img src="https://img.shields.io/badge/Dunkerque_GIS-城市热浪分析-294638?style=flat-square&logo=github&logoColor=white" height="28" /></a>
-  <a href="https://github.com/yicongl1/TN10-MOEX-OPC-Portfolio"><img src="https://img.shields.io/badge/MOEX-施工协调-294638?style=flat-square&logo=github&logoColor=white" height="28" /></a>
-  <a href="https://github.com/yicongl1/Drone-Delivery-2022"><img src="https://img.shields.io/badge/Drone_Delivery-无人机配送-294638?style=flat-square&logo=github&logoColor=white" height="28" /></a>
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-contact.svg" width="100%" alt="联系与网站" />
-  <a href="https://www.lyc6.com/"><img src="https://img.shields.io/badge/个人网站-lyc6.com-355B45?style=flat-square&logo=googlechrome&logoColor=white" height="28" /></a>
+  <a href="https://www.lyc6.com/"><img src="https://img.shields.io/badge/Website-lyc6.com-355B45?style=flat-square&logo=googlechrome&logoColor=white" height="28" /></a>
   <a href="https://github.com/yicongl1"><img src="https://img.shields.io/badge/GitHub-yicongl1-355B45?style=flat-square&logo=github&logoColor=white" height="28" /></a>
+  <a href="https://gitee.com/yicongl1"><img src="https://img.shields.io/badge/Gitee-yicongl1-355B45?style=flat-square&logo=gitee&logoColor=white" height="28" /></a>
+  <a href="https://www.linkedin.com/in/yicong-li-985b80285/"><img src="https://img.shields.io/badge/LinkedIn-Yicong_Li-355B45?style=flat-square&logo=linkedin&logoColor=white" height="28" /></a>
+  <a href="mailto:contact@lyc6.com"><img src="https://img.shields.io/badge/Email-contact%40lyc6.com-355B45?style=flat-square&logo=gmail&logoColor=white" height="28" /></a>
 </div>
