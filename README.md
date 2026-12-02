@@ -10,7 +10,7 @@
 <div align="center"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-now.svg" width="100%" alt="近期动态" /></div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-stats.svg?v=3" width="100%" alt="GitHub 数据中心" />
+  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-github-data.svg" width="100%" alt="GitHub 数据中心" />
 </div>
 
 <table width="100%">
