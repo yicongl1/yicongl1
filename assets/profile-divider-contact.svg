@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="92" viewBox="0 0 1440 92"><defs><linearGradient id="g"><stop stop-color="#00E676" stop-opacity="0"/><stop offset=".5" stop-color="#00E676"/><stop offset="1" stop-color="#00E676" stop-opacity="0"/></linearGradient></defs><rect width="1440" height="92" fill="#020A07"/><path d="M24 24H1416M24 68H1416" stroke="url(#g)" stroke-width="1"/><path d="M24 24v44M1416 24v44" stroke="#00E676" stroke-opacity=".65"/><circle cx="48" cy="46" r="5" fill="#00E676"/><text x="72" y="52" fill="#C9F7D5" font-family="monospace" font-size="25" letter-spacing="4">07 / LINKS</text><text x="1390" y="51" text-anchor="end" fill="#39A86D" font-family="monospace" font-size="13" letter-spacing="2">CONTACT</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="66" viewBox="0 0 1200 66">
+<rect width="1200" height="66" rx="14" fill="#172820"/>
+<rect x="1" y="1" width="1198" height="64" rx="13" fill="none" stroke="#3B6650"/>
+<circle cx="30" cy="33" r="4" fill="#86D6A9"/>
+<text x="52" y="40" fill="#E2F2E7" font-family="Arial,sans-serif" font-size="21" letter-spacing="4">06 / LINKS</text>
+<text x="1160" y="37" text-anchor="end" fill="#A8CBB4" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">CONNECT</text>
+<path d="M52 51 H1148" stroke="#355B45" stroke-width="1"/>
+</svg>
