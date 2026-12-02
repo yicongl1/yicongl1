@@ -150,6 +150,7 @@ p = card_start(495, 195, "GitHub 贡献统计")
 p += [
     f'<text x="25" y="34" fill="{GREEN}" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="26" font-weight="700">贡献活动</text>',
     f'<text x="470" y="33" text-anchor="end" fill="{MUTED}" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="14" letter-spacing="0.5">最近一年</text>',
+    '<path d="M25 49 H470" stroke="#86D6A9" stroke-opacity="0.45"/>',
     '<path d="M165 58 V165 M330 58 V165" stroke="#A8B5AE" stroke-width="1"/>',
     f'<text x="82" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="700">{total:,}</text>',
     f'<text x="82" y="126" text-anchor="middle" fill="{TEXT}" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="15">总贡献数</text>',
@@ -157,7 +158,7 @@ p += [
     f'<text x="247" y="126" text-anchor="middle" fill="{GREEN}" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700">当前连续贡献</text>',
     f'<text x="412" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="700">{longest}</text>',
     f'<text x="412" y="126" text-anchor="middle" fill="{TEXT}" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="15">最长连续贡献</text>',
-    f'<text x="82" y="148" text-anchor="middle" fill="{MUTED}" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="12">{start.strftime("%Y年%m月%d日")} 至 {today.strftime("%Y年%m月%d日")}</text>',
+    f'<text x="82" y="148" text-anchor="middle" fill="{MUTED}" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="12">最近一年</text>',
     f'<text x="247" y="148" text-anchor="middle" fill="{MUTED}" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="12">连续天数</text>',
     f'<text x="412" y="148" text-anchor="middle" fill="{MUTED}" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="12">最近一年</text>',
 ]
