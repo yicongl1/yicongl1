@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="190" viewBox="0 0 1440 190">
+<rect width="1440" height="190" rx="14" fill="#020A07"/><rect x="18" y="18" width="1404" height="154" rx="8" fill="none" stroke="#00E676" stroke-opacity=".38"/>
+<circle cx="52" cy="55" r="6" fill="#00E676"/><text x="78" y="65" fill="#00E676" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="29" font-weight="700">关于我</text>
+<g fill="#B8F5CE" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="27">
+<text x="78" y="111">我有城市工程与地理空间分析背景，关注城市系统、空间数据和数字技术的交汇。</text>
+<text x="78" y="153">我喜欢理解复杂问题、梳理系统关系，并通过研究与实际项目把想法转化为可用的工具。</text>
+</g></svg>
