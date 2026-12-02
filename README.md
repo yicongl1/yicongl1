@@ -11,30 +11,18 @@
   </td></tr>
 </table>
 
-<table width="100%" cellpadding="0" cellspacing="0">
-  <tr><td colspan="2" align="center" cellpadding="0">
-    <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-github-data.svg?v=4" width="100%" alt="GitHub 数据" />
-  </td></tr>
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://github.com/yicongl1">
-        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-stats.svg?v=8" width="100%" height="195" alt="GitHub 统计" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <a href="https://github.com/yicongl1">
-        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-streak.svg?v=8" width="100%" height="195" alt="连续贡献统计" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/yicongl1">
-        <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-languages.svg?v=8" width="100%" alt="常用语言分布" />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/profile-divider-github-data.svg?v=4" width="100%" alt="GitHub 数据" />
+</div>
+
+<div align="center">
+  <a href="https://github.com/yicongl1"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-stats.svg?v=8" width="49%" alt="GitHub 统计" /></a>
+  <a href="https://github.com/yicongl1"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-streak.svg?v=8" width="49%" alt="贡献活动" /></a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/yicongl1"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/main/assets/github-languages.svg?v=9" width="100%" alt="常用编程语言" /></a>
+</div>
 
 ---
 
