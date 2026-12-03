@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-gif-main
+  group: profile-gif-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -29,18 +29,46 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
       - run: python -m pip install Pillow
       - run: python profile/generator/generate_gif.py
-      - name: Commit generated GIF
+      - name: Commit GIF and refresh README image reference
+        env:
+          GH_BRANCH: ${{ github.ref_name }}
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           cp profile/profile-animated.gif /tmp/profile-animated.gif
-          git fetch origin "${GITHUB_REF_NAME}"
-          git reset --hard "origin/${GITHUB_REF_NAME}"
+          git fetch origin "${GH_BRANCH}"
+          git reset --hard "origin/${GH_BRANCH}"
           cp /tmp/profile-animated.gif profile/profile-animated.gif
           git add profile/profile-animated.gif
-          if git diff --cached --quiet; then
-            echo "GIF is already up to date"
-            exit 0
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate animated profile GIF"
+            git push origin "HEAD:${GH_BRANCH}"
           fi
-          git commit -m "Generate animated profile GIF"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+          GIF_COMMIT=$(git log -1 --format=%H -- profile/profile-animated.gif)
+          python - "${GIF_COMMIT}" <<'PY'
+          import pathlib, sys
+          sha = sys.argv[1]
+          path = pathlib.Path("README.md")
+          content = path.read_text(encoding="utf-8")
+          prefix = "https://raw.githubusercontent.com/yicongl1/yicongl1/"
+          marker = "/profile/profile-animated.gif"
+          start = content.find(prefix)
+          if start < 0:
+              raise SystemExit("Could not find raw GitHub image URL prefix in README.md.")
+          path_start = content.find(marker, start)
+          if path_start < 0:
+              raise SystemExit("Could not find profile GIF path in README.md.")
+          url_end = path_start + len(marker)
+          content = content[:start] + prefix + sha + content[path_start:url_end] + content[url_end:]
+          path.write_text(content, encoding="utf-8")
+          PY
+
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh README profile GIF reference"
+            git push origin "HEAD:${GH_BRANCH}"
+          fi

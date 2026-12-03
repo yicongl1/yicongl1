@@ -1,14 +1,14 @@
 <!-- LYC6 / 个人主页 -->
 <div align="center">
-  <a href="https://www.lyc6.com/" title="访问个人网站"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/design/github-data-indigo/profile/profile-animated.gif?v=20261203i" width="100%" alt="个人主页" /></a>
+  <a href="https://www.lyc6.com/" title="访问个人网站"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/6618a756bc8144a5cdcf7575c5571f6c9be835c2/profile/profile-animated.gif" width="100%" alt="个人主页" /></a>
 </div>
 
 <div align="center">
-  <a href="https://www.lyc6.com/"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/b71d3630dae1f80c0247b75c87ffae650ddcc902/assets/profile-about-v2.svg?v=20261203h" width="100%" alt="关于我" /></a>
+  <a href="https://www.lyc6.com/"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/2caa5222e1091fab35cb77a5a5dbe6e2968afd25/assets/profile-about-v2.svg" width="100%" alt="关于我" /></a>
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/b71d3630dae1f80c0247b75c87ffae650ddcc902/assets/profile-now-v2.svg?v=20261203h" width="100%" alt="近期动态" />
+  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/bb76e37e020eba3f422f8a647e60f4d661215ddd/assets/profile-now-v2.svg" width="100%" alt="近期动态" />
 </div>
 
 <hr />
