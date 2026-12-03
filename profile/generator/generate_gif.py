@@ -7,7 +7,7 @@ with open(os.path.join(ROOT, "data.json"), encoding="utf-8") as f:
 
 CFG = DATA.get("animation", {})
 W, H = int(CFG.get("width", 1920)), int(CFG.get("height", 1000))
-FPS = int(CFG.get("fps", 24))
+FPS = int(CFG.get("fps", 30))
 SECONDS = float(CFG.get("duration_seconds", 8))
 N = FPS * int(SECONDS)
 COLS = int(CFG.get("columns", 104))
@@ -82,20 +82,24 @@ for frame_no in range(N):
 
     for s in streams:
         step = int(s["font_size"] * 1.55)
-        travel = H + s["length"] * step
+        # Let the entire tail clear the bottom before the stream wraps to the top.
+        travel = H + 2 * s["length"] * step
         head = (s["start"] + travel * s["cycles"] * frame_no / N) % travel - s["length"] * step
         rain_font = RAIN_FONTS[s["font_size"]]
         for j in range(s["length"]):
             y = head - j * step
-            if -28 < y < H + 20:
+            if -72 < y < H + 72:
                 glyph_shift = (frame_no * len(s["glyphs"])) // N
                 glyph = s["glyphs"][(j + glyph_shift) % len(s["glyphs"])]
                 # Softly fade streams as they enter and leave the screen instead of cutting off at the frame edge.
                 fade = 1 - j / s["length"]
-                top_phase = max(0.0, min(1.0, (y + 28) / 92.0))
-                bottom_phase = max(0.0, min(1.0, (H + 24 - y) / 156.0))
-                top_fade = top_phase * top_phase * (3.0 - 2.0 * top_phase)
-                bottom_fade = bottom_phase * bottom_phase * (3.0 - 2.0 * bottom_phase)
+                def smoothstep(a, b, value):
+                    x = max(0.0, min(1.0, (value - a) / (b - a)))
+                    return x * x * (3.0 - 2.0 * x)
+                # A long phosphor fade-in/fade-out makes each complete stream drift
+                # through the screen and disappear only after its tail has passed.
+                top_fade = smoothstep(-72.0, 170.0, y)
+                bottom_fade = 1.0 - smoothstep(H - 220.0, H + 72.0, y)
                 edge_fade = top_fade * bottom_fade
                 alpha = int((18 + 205 * fade * s["brightness"]) * edge_fade)
                 if alpha < 3:
@@ -143,7 +147,6 @@ for frame_no in range(N):
                 shown += "_"
             pd.text((W*.14, line_y[idx]), shown, font=SMALL, fill=(125, 255, 170, 255))
     pd.text((W*.86, H*.305), "在线", font=SMALL, fill=(158, 211, 171, 220), anchor="ra")
-    pd.text((W*.86, H*.715), "WWW.LYC6.COM", font=SMALL, fill=(0, 230, 118, 245), anchor="ra")
     frame = Image.alpha_composite(frame, panel)
     frames.append(frame.convert("RGB"))
 
