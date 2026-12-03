@@ -54,7 +54,7 @@ jobs:
           sha = sys.argv[1]
           path = pathlib.Path("README.md")
           content = path.read_text(encoding="utf-8")
-          pattern = r'(https://raw\githubusercontent\com/yicongl1/yicongl1/)[^/]+(/profile/profile-animated\gif)(?:\\?[^"\\s]*)?'
+          pattern = r'(https://raw\.githubusercontent\.com/yicongl1/yicongl1/)[^/]+(/profile/profile-animated\.gif)(?:\?[^"\s]*)?'
           updated, count = re.subn(pattern, lambda m: m.group(1) + sha + m.group(2), content, count=1)
           if count != 1:
               raise SystemExit("Expected exactly one profile GIF URL in README.md; refusing to publish a stale reference.")
