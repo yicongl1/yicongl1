@@ -50,15 +50,21 @@ jobs:
 
           GIF_COMMIT=$(git log -1 --format=%H -- profile/profile-animated.gif)
           python - "${GIF_COMMIT}" <<'PY'
-          import pathlib, re, sys
+          import pathlib, sys
           sha = sys.argv[1]
           path = pathlib.Path("README.md")
           content = path.read_text(encoding="utf-8")
-          pattern = r'(https://raw\.githubusercontent\.com/yicongl1/yicongl1/)[^/]+(/profile/profile-animated\.gif)(?:\?[^"\s]*)?'
-          updated, count = re.subn(pattern, lambda m: m.group(1) + sha + m.group(2), content, count=1)
-          if count != 1:
-              raise SystemExit("Expected exactly one profile GIF URL in README.md; refusing to publish a stale reference.")
-          path.write_text(updated, encoding="utf-8")
+          prefix = "https://raw.githubusercontent.com/yicongl1/yicongl1/"
+          marker = "/profile/profile-animated.gif"
+          start = content.find(prefix)
+          if start < 0:
+              raise SystemExit("Could not find raw GitHub image URL prefix in README.md.")
+          path_start = content.find(marker, start)
+          if path_start < 0:
+              raise SystemExit("Could not find profile GIF path in README.md.")
+          url_end = path_start + len(marker)
+          content = content[:start] + prefix + sha + content[path_start:url_end] + content[url_end:]
+          path.write_text(content, encoding="utf-8")
           PY
 
           git add README.md
