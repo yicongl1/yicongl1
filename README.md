@@ -4,11 +4,11 @@
 </div>
 
 <div align="center">
-  <a href="https://www.lyc6.com/"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/11465f293cd625460aab1b712139882ad446285f/assets/profile-about-v2.svg" width="100%" alt="关于我" /></a>
+  <a href="https://www.lyc6.com/"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/785f613ddc64b10aac2632c222e7bd7233a77e6a/assets/profile-about-v2.svg" width="100%" alt="关于我" /></a>
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/675b2377bbc7246ac5bde393bd2f1f91ad8cb8f2/assets/profile-now-v2.svg" width="100%" alt="近期动态" />
+  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/bbd96e7dd3a8eb818c5b61f1a2b0a24fb9252e4c/assets/profile-now-v2.svg" width="100%" alt="近期动态" />
 </div>
 
 <hr />
