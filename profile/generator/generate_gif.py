@@ -38,15 +38,22 @@ for i in range(COLS):
         "glyphs": [rng.choice(glyphs) for _ in range(42)]
     })
 
-# Soft evergreen background with a subtle vignette; avoid pure black and neon green.
+# Layered monitor-black background: restrained emerald center glow, cool shadows and a soft vignette.
 base = Image.new("RGB", (W, H))
 px = base.load()
 for y in range(H):
-    vy = abs(y - H / 2) / (H / 2)
+    ny = y / max(1, H - 1)
     for x in range(W):
-        vx = abs(x - W / 2) / (W / 2)
-        shade = 1 - .22 * max(vx, vy)
-        px[x, y] = (int(5 * shade), int(7 * shade), int(6 * shade))
+        nx = x / max(1, W - 1)
+        dx, dy = (nx - .42) / .72, (ny - .12) / .92
+        glow = math.exp(-(dx * dx * 1.8 + dy * dy * 2.4))
+        vignette = 1 - .34 * max(abs(nx - .5) * 1.55, abs(ny - .5) * 1.65)
+        top_light = max(0.0, 1 - ny * 1.7)
+        px[x, y] = (
+            int((2.0 + 2.0 * glow) * vignette),
+            int((4.0 + 10.0 * glow + 1.2 * top_light) * vignette),
+            int((3.0 + 5.0 * glow) * vignette)
+        )
 base = base.convert("RGBA")
 
 # Very faint technical grid and edge framing.
@@ -59,16 +66,12 @@ for y in range(0, H, 64):
 gd.rounded_rectangle((26, 26, W-26, H-26), radius=14, outline=(112, 173, 132, 95), width=2)
 base = Image.alpha_composite(base, grid)
 
-# Fine monochrome display grain and faint scanlines, generated once so they do not flicker.
-grain = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-grain_draw = ImageDraw.Draw(grain)
-for _ in range((W * H) // 420):
-    gx, gy = rng.randrange(W), rng.randrange(H)
-    level = rng.choice([95, 125, 150, 175])
-    grain_draw.point((gx, gy), fill=(level, level + 3, level + 1, rng.randint(5, 13)))
+# Subtle CRT scanlines only; tonal depth comes from the layered vignette above, not visible speckle.
+scan = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+scan_draw = ImageDraw.Draw(scan)
 for gy in range(3, H, 5):
-    grain_draw.line((0, gy, W, gy), fill=(135, 143, 138, 7), width=1)
-base = Image.alpha_composite(base, grain)
+    scan_draw.line((0, gy, W, gy), fill=(115, 160, 128, 5), width=1)
+base = Image.alpha_composite(base, scan)
 
 frames = []
 for frame_no in range(N):
@@ -104,7 +107,7 @@ for frame_no in range(N):
     # Central translucent glass panel keeps the identity readable while rain remains visible.
     panel = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     pd = ImageDraw.Draw(panel)
-    panel_box = (W*.105, H*.265, W*.895, H*.735)
+    panel_box = (W*.105, H*.255, W*.895, H*.770)
     pd.rounded_rectangle(panel_box, radius=26, fill=(2, 6, 4, 220), outline=(112, 173, 132, 125), width=2)
 
     # Animated small status points, restrained and functional.
@@ -131,9 +134,8 @@ for frame_no in range(N):
             if visible_count < len(line) and cursor_on:
                 shown += "_"
             pd.text((W*.14, line_y[idx]), shown, font=SMALL, fill=(125, 255, 170, 255))
-    pd.text((W*.14, H*.700), "HTTPS://WWW.LYC6.COM", font=LABEL, fill=(0, 230, 118, 255))
     pd.text((W*.86, H*.305), "在线", font=SMALL, fill=(158, 211, 171, 220), anchor="ra")
-    pd.text((W*.86, H*.700), "PROFILE  //  GITHUB", font=SMALL, fill=(116, 153, 126, 230), anchor="ra")
+    pd.text((W*.86, H*.715), "WWW.LYC6.COM", font=SMALL, fill=(0, 230, 118, 245), anchor="ra")
     frame = Image.alpha_composite(frame, panel)
     frames.append(frame.convert("RGB"))
 
