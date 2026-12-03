@@ -90,10 +90,18 @@ for frame_no in range(N):
             if -28 < y < H + 20:
                 glyph_shift = (frame_no * len(s["glyphs"])) // N
                 glyph = s["glyphs"][(j + glyph_shift) % len(s["glyphs"])]
+                # Softly fade streams as they enter and leave the screen instead of cutting off at the frame edge.
                 fade = 1 - j / s["length"]
-                alpha = int(18 + 205 * fade * s["brightness"])
+                top_phase = max(0.0, min(1.0, (y + 28) / 92.0))
+                bottom_phase = max(0.0, min(1.0, (H + 24 - y) / 156.0))
+                top_fade = top_phase * top_phase * (3.0 - 2.0 * top_phase)
+                bottom_fade = bottom_phase * bottom_phase * (3.0 - 2.0 * bottom_phase)
+                edge_fade = top_fade * bottom_fade
+                alpha = int((18 + 205 * fade * s["brightness"]) * edge_fade)
+                if alpha < 3:
+                    continue
                 if j == 0:
-                    color = (205, 255, 222, int(225 + 30 * s["brightness"]))
+                    color = (205, 255, 222, int((225 + 30 * s["brightness"]) * edge_fade))
                 else:
                     green = int(55 + 190 * fade * s["brightness"])
                     blue = int(62 + 105 * fade * s["brightness"])
