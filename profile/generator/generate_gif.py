@@ -31,7 +31,7 @@ for i in range(COLS):
     streams.append({
         "x": int(i * CELL + CELL * .16),
         "start": rng.uniform(-H, H),
-        "speed": rng.choice([0.32, 0.42, 0.52, 0.66, 0.78]),
+        "cycles": rng.choice([1, 1, 2, 2, 3]),
         "font_size": rng.choice([12, 14, 16, 18]),
         "brightness": rng.uniform(0.38, 0.78),
         "length": rng.randint(9, 22),
@@ -46,7 +46,7 @@ for y in range(H):
     for x in range(W):
         vx = abs(x - W / 2) / (W / 2)
         shade = 1 - .22 * max(vx, vy)
-        px[x, y] = (int(7 * shade), int(16 * shade), int(12 * shade))
+        px[x, y] = (int(5 * shade), int(7 * shade), int(6 * shade))
 base = base.convert("RGBA")
 
 # Very faint technical grid and edge framing.
@@ -59,6 +59,17 @@ for y in range(0, H, 64):
 gd.rounded_rectangle((26, 26, W-26, H-26), radius=14, outline=(112, 173, 132, 95), width=2)
 base = Image.alpha_composite(base, grid)
 
+# Fine monochrome display grain and faint scanlines, generated once so they do not flicker.
+grain = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+grain_draw = ImageDraw.Draw(grain)
+for _ in range((W * H) // 420):
+    gx, gy = rng.randrange(W), rng.randrange(H)
+    level = rng.choice([95, 125, 150, 175])
+    grain_draw.point((gx, gy), fill=(level, level + 3, level + 1, rng.randint(5, 13)))
+for gy in range(3, H, 5):
+    grain_draw.line((0, gy, W, gy), fill=(135, 143, 138, 7), width=1)
+base = Image.alpha_composite(base, grain)
+
 frames = []
 for frame_no in range(N):
     t = frame_no / FPS
@@ -69,7 +80,7 @@ for frame_no in range(N):
     for s in streams:
         step = int(s["font_size"] * 1.55)
         travel = H + s["length"] * step
-        head = (s["start"] + travel * s["speed"] * frame_no / N) % travel - s["length"] * step
+        head = (s["start"] + travel * s["cycles"] * frame_no / N) % travel - s["length"] * step
         rain_font = RAIN_FONTS[s["font_size"]]
         for j in range(s["length"]):
             y = head - j * step
@@ -94,7 +105,7 @@ for frame_no in range(N):
     panel = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     pd = ImageDraw.Draw(panel)
     panel_box = (W*.105, H*.265, W*.895, H*.735)
-    pd.rounded_rectangle(panel_box, radius=26, fill=(10, 21, 16, 214), outline=(112, 173, 132, 125), width=2)
+    pd.rounded_rectangle(panel_box, radius=26, fill=(7, 10, 8, 226), outline=(112, 173, 132, 125), width=2)
 
     # Animated small status points, restrained and functional.
     pulse = int(130 + 100 * (0.5 + 0.5 * math.sin(2 * math.pi * frame_no / FPS)))
