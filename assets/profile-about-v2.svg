@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="320" viewBox="0 0 1440 320" role="img" aria-label="about.txt">
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="320" viewBox="0 0 1440 320" role="img" aria-label="关于我.txt">
 <defs>
   <radialGradient id="screen" cx="48%" cy="35%" r="92%">
     <stop offset="0" stop-color="#061407"/>
@@ -8,23 +8,20 @@
   <pattern id="scanlines" width="2" height="4" patternUnits="userSpaceOnUse">
     <path d="M0 3.5H2" stroke="#52FF70" stroke-opacity=".055" stroke-width=".55"/>
   </pattern>
-  <filter id="phosphor" x="-5%" y="-30%" width="110%" height="160%">
-    <feGaussianBlur stdDeviation="1.25"/>
-  </filter>
 </defs>
 <rect width="1440" height="320" rx="12" fill="#000200"/>
 <rect width="1440" height="320" rx="12" fill="url(#screen)"/>
 <rect width="1440" height="320" rx="12" fill="url(#scanlines)"/>
+<text x="78" y="66" font-family="DejaVu Sans Mono,monospace,Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="22" fill="#00FF41" opacity=".18">PS C:\yicongl1\profile&gt; Get-Content .\关于我.txt</text>
 <g font-family="DejaVu Sans Mono,monospace,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
-  <text x="78" y="66" fill="#00FF41" opacity=".48" filter="url(#phosphor)" font-size="22">PS C:\LYC6\profile&gt; Get-Content .\about.txt</text>
-  <text x="78" y="66" fill="#39FF62" font-size="22">PS C:\LYC6\profile&gt; <tspan fill="#B5FFC2">Get-Content .\about.txt</tspan></text>
+  <text x="78" y="66" font-size="22"><tspan fill="#39FF62">PS C:\yicongl1\profile&gt; </tspan><tspan fill="#C8D6CA">Get-Content </tspan><tspan fill="#DDF59A" text-decoration="underline">.\关于我.txt</tspan></text>
 </g>
-<g fill="#8CFF9B" font-family="DejaVu Sans Mono,monospace,Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="18">
+<g fill="#AEB7AF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="18">
   <text x="78" y="126">01  我毕业于贡比涅技术大学（UTC）城市工程专业，拥有上海大学信息工程学士背景。</text>
-  <text x="78" y="166">02  我的经历连接城市与数字技术：GIS 与城市数据分析、数据库和工程仿真，也参与建筑项目现场协调。</text>
-  <text x="78" y="206">03  我也做过无人机、机器人和嵌入式控制项目，喜欢从实际问题出发，用工程方法把事情做得更好。</text>
-  <text x="78" y="246">04  可使用中文、英语和法语交流。</text>
+  <text x="78" y="158">02  我的经历连接城市与数字技术：GIS 与城市数据分析、数据库和工程仿真，也参与建筑项目现场协调。</text>
+  <text x="78" y="190">03  我也做过无人机、机器人和嵌入式控制项目，喜欢从实际问题出发，用工程方法把事情做得更好。</text>
+  <text x="78" y="222">04  可使用中文、英语和法语交流。</text>
 </g>
-<text x="78" y="294" fill="#39FF62" font-family="DejaVu Sans Mono,monospace" font-size="17">[END]</text>
-<rect x="139" y="280" width="10" height="16" fill="#39FF62" opacity=".72"/>
+<text x="78" y="270" fill="#39FF62" font-family="DejaVu Sans Mono,monospace" font-size="17">[END]</text>
+<rect x="139" y="256" width="10" height="16" fill="#39FF62" opacity=".72"/>
 </svg>
