@@ -1,6 +1,6 @@
 <!-- LYC6 / 个人主页 -->
 <div align="center">
-  <a href="https://www.lyc6.com/" title="访问个人网站"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/7551fe9e9fa0b4edc682bdee11dfca5e1d08935e/profile/profile-animated.gif" width="100%" alt="个人主页" /></a>
+  <a href="https://www.lyc6.com/" title="访问个人网站"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/32c8b66f98014985eaa5a3a1af2d46ecaafbaaf6/profile/profile-animated.gif" width="100%" alt="个人主页" /></a>
 </div>
 
 <div align="center">
