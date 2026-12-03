@@ -1,17 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub 贡献统计">
-<rect width="495" height="195" rx="12" fill="#111D34"/>
-<rect x="1" y="1" width="493" height="193" rx="11" fill="none" stroke="#526B91"/>
-<text x="25" y="34" fill="#F2C66D" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="26" font-weight="700">贡献活动</text>
-<text x="470" y="33" text-anchor="end" fill="#C0CDE2" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="14" letter-spacing="0.5">最近一年</text>
-<path d="M25 49 H470" stroke="#526B91"/>
-<path d="M165 58 V165 M330 58 V165" stroke="#71819D" stroke-width="1"/>
-<text x="82" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="700">659</text>
-<text x="82" y="126" text-anchor="middle" fill="#DCE5F5" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="15">总贡献数</text>
-<text x="247" y="103" text-anchor="middle" fill="#F2C66D" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="700">3</text>
-<text x="247" y="126" text-anchor="middle" fill="#F2C66D" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700">当前连续贡献</text>
-<text x="412" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="700">27</text>
-<text x="412" y="126" text-anchor="middle" fill="#DCE5F5" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="15">最长连续贡献</text>
-<text x="82" y="148" text-anchor="middle" fill="#C0CDE2" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="12">最近一年</text>
-<text x="247" y="148" text-anchor="middle" fill="#C0CDE2" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="12">连续天数</text>
-<text x="412" y="148" text-anchor="middle" fill="#C0CDE2" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="12">最近一年</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub 贡献活动">
+<defs><linearGradient id="blue" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#EAF5FF"/><stop offset="1" stop-color="#F7FBFF"/></linearGradient></defs>
+<rect width="495" height="195" rx="17" fill="url(#blue)" stroke="#83B9F5" stroke-width="2"/>
+<path d="M1 17Q1 1 17 1H478Q494 1 494 17V55H1Z" fill="#CDE6FF"/>
+<rect x="17" y="10" width="202" height="34" rx="17" fill="#B7D9FF" opacity=".75"/>
+<g transform="translate(30 13)" stroke="#D99A36" stroke-width="2"><path d="M5 2h24v13c0 11-7 16-12 16S5 26 5 15z" fill="#FFD45E"/><path d="M5 7H0v7c0 6 4 8 9 8M29 7h5v7c0 6-4 8-9 8" fill="none"/><path d="M12 32h10M17 31v5" fill="none"/></g>
+<text x="78" y="37" fill="#314477" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700">贡献活动</text>
+<rect x="387" y="12" width="91" height="29" rx="15" fill="#F7FBFF" stroke="#B6D7F8"/><text x="432" y="31" text-anchor="middle" fill="#526A9A" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="13">最近一年</text>
+<path d="M18 55H477M165 68V166M330 68V166" stroke="#B9D8F8"/>
+<g fill="#2D3C79" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="700" text-anchor="middle"><text x="82" y="107">659</text><text x="247" y="107">3</text><text x="412" y="107">27</text></g>
+<g fill="#435581" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="15" text-anchor="middle"><text x="82" y="132">总贡献数</text><text x="247" y="132">当前连续贡献</text><text x="412" y="132">最长连续贡献</text></g>
+<g fill="#7185B4" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="12" text-anchor="middle"><text x="82" y="153">最近一年</text><text x="247" y="153">连续天数</text><text x="412" y="153">最近一年</text></g>
+<rect x="193" y="137" width="108" height="23" rx="11" fill="#FFE28A"/><text x="247" y="153" text-anchor="middle" fill="#765C25" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="12" font-weight="700">连续贡献</text>
+<g fill="#8CC6F6" opacity=".65"><path d="M0 183q18-20 37 0q16-15 33 0h-70z"/><path d="M425 190q17-18 34 0q15-13 36 0z"/></g>
+<g fill="#FFD46D"><path d="M116 69l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M362 76l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
 </svg>
