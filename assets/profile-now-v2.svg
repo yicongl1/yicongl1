@@ -12,11 +12,11 @@
 <rect width="1440" height="320" rx="12" fill="#000200"/>
 <rect width="1440" height="320" rx="12" fill="url(#screen)"/>
 <rect width="1440" height="320" rx="12" fill="url(#scanlines)"/>
-<text x="78" y="66" font-family="DejaVu Sans Mono,monospace,Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="22" fill="#00FF41" opacity=".18">PS C:\yicongl1\profile&gt; Get-Content .\近期动态.txt</text>
-<g font-family="DejaVu Sans Mono,monospace,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<text x="78" y="66" font-family="Consolas, 'Microsoft YaHei', monospace" font-size="22" fill="#00FF41" opacity=".18">PS C:\yicongl1\profile&gt; Get-Content .\近期动态.txt</text>
+<g font-family="Consolas, 'Microsoft YaHei', monospace">
   <text x="78" y="66" font-size="22"><tspan fill="#39FF62">PS C:\yicongl1\profile&gt; </tspan><tspan fill="#C8D6CA">Get-Content </tspan><tspan fill="#DDF59A" text-decoration="underline">.\近期动态.txt</tspan></text>
 </g>
-<g fill="#AEB7AF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="18">
+<g fill="#C2CDC4" font-family="Consolas, 'Microsoft YaHei', monospace" font-size="18" font-weight="600">
   <text x="78" y="126">01  建设个人网站，整理个人文件与项目记录。</text>
   <text x="78" y="158">02  准备参与 Humanitarian OpenStreetMap Team，并学习 QGIS / OSGeo 社区实践。</text>
   <text x="78" y="190">03  目前在上海寻找正式工作，目标职位：Digital Project Engineer / 数字化项目工程师 / 技术项目工程师。</text>
