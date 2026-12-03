@@ -1,33 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="280" viewBox="0 0 1440 280" role="img" aria-label="关于我">
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="320" viewBox="0 0 1440 320" role="img" aria-label="about.txt">
 <defs>
-  <radialGradient id="crt" cx="48%" cy="42%" r="82%">
-    <stop offset="0" stop-color="#061A09"/>
-    <stop offset=".68" stop-color="#020803"/>
+  <radialGradient id="screen" cx="48%" cy="35%" r="92%">
+    <stop offset="0" stop-color="#061407"/>
+    <stop offset=".58" stop-color="#020803"/>
     <stop offset="1" stop-color="#000200"/>
   </radialGradient>
-  <pattern id="scan" width="3" height="4" patternUnits="userSpaceOnUse">
-    <path d="M0 3.5H3" stroke="#38FF62" stroke-opacity=".035" stroke-width=".5"/>
+  <pattern id="scanlines" width="2" height="4" patternUnits="userSpaceOnUse">
+    <path d="M0 3.5H2" stroke="#52FF70" stroke-opacity=".055" stroke-width=".55"/>
   </pattern>
-  <linearGradient id="border" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#0B6A25"/>
-    <stop offset=".5" stop-color="#1A9A3A"/>
-    <stop offset="1" stop-color="#0B6A25"/>
-  </linearGradient>
-  <filter id="phosphor" x="-10%" y="-30%" width="120%" height="160%">
-    <feGaussianBlur stdDeviation="1.4"/>
+  <filter id="phosphor" x="-5%" y="-30%" width="110%" height="160%">
+    <feGaussianBlur stdDeviation="1.25"/>
   </filter>
 </defs>
-<rect width="1440" height="280" rx="18" fill="#000200"/>
-<rect width="1440" height="280" rx="18" fill="url(#crt)"/>
-<rect width="1440" height="280" rx="18" fill="url(#scan)"/>
-<rect x="18" y="18" width="1404" height="244" rx="12" fill="none" stroke="url(#border)" stroke-opacity=".82" stroke-width="1.5"/>
-<circle cx="52" cy="53" r="6" fill="#00FF41"/>
-<text x="78" y="64" fill="#39FF62" font-family="DejaVu Sans Mono,monospace,Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="700">root@lyc6:~# 关于我</text>
-<path d="M78 84H1360" stroke="#00B52E" stroke-opacity=".62" stroke-width="1"/>
-<g fill="#8CFF9B" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20">
-  <text x="78" y="118">01 // 我毕业于贡比涅技术大学（UTC）城市工程专业，拥有上海大学信息工程学士背景。</text>
-  <text x="78" y="155">02 // 我的经历连接城市与数字技术：GIS 与城市数据分析、数据库和工程仿真，也参与建筑项目现场协调。</text>
-  <text x="78" y="192">03 // 我也做过无人机、机器人和嵌入式控制项目，喜欢从实际问题出发，用工程方法把事情做得更好。</text>
-  <text x="78" y="229">04 // 可使用中文、英语和法语交流。</text>
+<rect width="1440" height="320" rx="12" fill="#000200"/>
+<rect width="1440" height="320" rx="12" fill="url(#screen)"/>
+<rect width="1440" height="320" rx="12" fill="url(#scanlines)"/>
+<g font-family="DejaVu Sans Mono,monospace,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+  <text x="78" y="66" fill="#00FF41" opacity=".48" filter="url(#phosphor)" font-size="22">PS C:\LYC6\profile&gt; Get-Content .\about.txt</text>
+  <text x="78" y="66" fill="#39FF62" font-size="22">PS C:\LYC6\profile&gt; <tspan fill="#B5FFC2">Get-Content .\about.txt</tspan></text>
 </g>
+<g fill="#8CFF9B" font-family="DejaVu Sans Mono,monospace,Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="18">
+  <text x="78" y="126">01  我毕业于贡比涅技术大学（UTC）城市工程专业，拥有上海大学信息工程学士背景。</text>
+  <text x="78" y="166">02  我的经历连接城市与数字技术：GIS 与城市数据分析、数据库和工程仿真，也参与建筑项目现场协调。</text>
+  <text x="78" y="206">03  我也做过无人机、机器人和嵌入式控制项目，喜欢从实际问题出发，用工程方法把事情做得更好。</text>
+  <text x="78" y="246">04  可使用中文、英语和法语交流。</text>
+</g>
+<text x="78" y="294" fill="#39FF62" font-family="DejaVu Sans Mono,monospace" font-size="17">[END]</text>
+<rect x="139" y="280" width="10" height="16" fill="#39FF62" opacity=".72"/>
 </svg>
