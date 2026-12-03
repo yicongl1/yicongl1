@@ -1,14 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="250" viewBox="0 0 1440 250" role="img" aria-label="近期动态">
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="265" viewBox="0 0 1440 265" role="img" aria-label="近期动态">
 <defs><linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17251E"/><stop offset="1" stop-color="#1B2B22"/></linearGradient></defs>
-<rect width="1440" height="250" rx="18" fill="url(#panel)"/>
-<rect x="18" y="18" width="1404" height="214" rx="12" fill="none" stroke="#789B80" stroke-opacity=".62" stroke-width="1.5"/>
+<rect width="1440" height="265" rx="18" fill="url(#panel)"/>
+<rect x="18" y="18" width="1404" height="229" rx="12" fill="none" stroke="#789B80" stroke-opacity=".62" stroke-width="1.5"/>
 <circle cx="52" cy="53" r="6" fill="#91C6A0"/>
 <text x="78" y="63" fill="#A9D7B5" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="29" font-weight="700">近期动态</text>
 <path d="M78 79H1360" stroke="#789B80" stroke-opacity=".38"/>
-<g fill="#D5E4D8" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="24">
+<g fill="#D5E4D8" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="22">
 <text x="78" y="119">01  /  建设个人网站，整理个人文件与项目记录。</text>
 <text x="78" y="160">02  /  准备参与 Humanitarian OpenStreetMap Team，并学习 QGIS / OSGeo 社区实践。</text>
-<text x="78" y="201">03  /  目前在上海寻找正式工作，关注智慧城市、GIS、数字孪生、能源与基础设施、城市数据。</text>
+<text x="78" y="201">03  /  目前在上海寻找正式工作，目标职位：Digital Project Engineer / 数字化项目工程师 / 技术项目工程师。</text>
+<text x="78" y="242">04  /  关注智慧城市、GIS、数字孪生、能源与基础设施、城市数据。</text>
 </g>
-<g fill="#91C6A0" opacity=".65"><circle cx="1368" cy="198" r="3"/><circle cx="1355" cy="210" r="2"/><circle cx="1380" cy="217" r="2"/></g>
+<g fill="#91C6A0" opacity=".65"><circle cx="1368" cy="210" r="3"/><circle cx="1355" cy="222" r="2"/><circle cx="1380" cy="229" r="2"/></g>
 </svg>
