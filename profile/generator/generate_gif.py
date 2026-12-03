@@ -17,7 +17,7 @@ FONT_PATH = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 BOLD_PATH = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 CJK_PATH = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
 CJK_BOLD_PATH = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
-RAIN_FONTS = {size: ImageFont.truetype(FONT_PATH, size) for size in (12, 14, 16, 18)}
+RAIN_FONTS = {size: ImageFont.truetype(CJK_PATH, size) for size in (12, 14, 16, 18)}
 SMALL = ImageFont.truetype(CJK_PATH, 16)
 LABEL = ImageFont.truetype(CJK_PATH, 21)
 NAME = ImageFont.truetype(BOLD_PATH, 82)
@@ -25,7 +25,7 @@ SUB = ImageFont.truetype(CJK_BOLD_PATH, 21)
 OUT = os.path.join(ROOT, "profile-animated.gif")
 
 rng = random.Random(20261128)
-glyphs = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+glyphs = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZｱｲｳｴｵｶｷｸｹｺｻｼｽｾｿﾀﾁﾂﾃﾄﾅﾆﾇﾈﾉﾊﾋﾌﾍﾎﾏﾐﾑﾒﾓﾔﾕﾖﾗﾘﾙﾚﾛﾜ"
 streams = []
 for i in range(COLS):
     streams.append({
@@ -33,8 +33,8 @@ for i in range(COLS):
         "start": rng.uniform(-H, H),
         "cycles": rng.choice([1, 1, 2, 2, 3]),
         "font_size": rng.choice([12, 14, 16, 18]),
-        "brightness": rng.uniform(0.38, 0.78),
-        "length": rng.randint(9, 22),
+        "brightness": rng.uniform(0.62, 1.0),
+        "length": rng.randint(12, 28),
         "glyphs": [rng.choice(glyphs) for _ in range(42)]
     })
 
@@ -88,35 +88,35 @@ for frame_no in range(N):
                 glyph_shift = (frame_no * len(s["glyphs"])) // N
                 glyph = s["glyphs"][(j + glyph_shift) % len(s["glyphs"])]
                 fade = 1 - j / s["length"]
-                alpha = int(10 + 155 * fade * s["brightness"])
+                alpha = int(18 + 205 * fade * s["brightness"])
                 if j == 0:
-                    color = (190, 226, 200, int(175 + 55 * s["brightness"]))
+                    color = (205, 255, 222, int(225 + 30 * s["brightness"]))
                 else:
-                    green = int(82 + 82 * fade * s["brightness"])
-                    blue = int(91 + 37 * fade * s["brightness"])
-                    color = (int(48 + 24 * fade), green, blue, alpha)
+                    green = int(55 + 190 * fade * s["brightness"])
+                    blue = int(62 + 105 * fade * s["brightness"])
+                    color = (int(8 + 18 * fade * s["brightness"]), green, blue, alpha)
                 rd.text((s["x"], y), glyph, font=rain_font, fill=color)
 
     # Slight glow on the rain, then crisp glyphs above it.
-    frame = Image.alpha_composite(frame, rain.filter(ImageFilter.GaussianBlur(3)))
+    frame = Image.alpha_composite(frame, rain.filter(ImageFilter.GaussianBlur(4)))
     frame = Image.alpha_composite(frame, rain)
 
     # Central translucent glass panel keeps the identity readable while rain remains visible.
     panel = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     pd = ImageDraw.Draw(panel)
     panel_box = (W*.105, H*.265, W*.895, H*.735)
-    pd.rounded_rectangle(panel_box, radius=26, fill=(7, 10, 8, 226), outline=(112, 173, 132, 125), width=2)
+    pd.rounded_rectangle(panel_box, radius=26, fill=(2, 6, 4, 220), outline=(112, 173, 132, 125), width=2)
 
     # Animated small status points, restrained and functional.
     pulse = int(130 + 100 * (0.5 + 0.5 * math.sin(2 * math.pi * frame_no / FPS)))
-    pd.ellipse((W*.135, H*.315, W*.135+12, H*.315+12), fill=(126, 202, 151, pulse))
-    pd.text((W*.15, H*.303), "LYC6  /  个人主页", font=SMALL, fill=(158, 211, 171, 255))
+    pd.ellipse((W*.135, H*.315, W*.135+12, H*.315+12), fill=(0, 230, 118, pulse))
+    pd.text((W*.15, H*.303), "[ LYC6 // PERSONAL_PROFILE ]", font=SMALL, fill=(158, 211, 171, 255))
     pd.text((W*.14, H*.405), DATA.get("identity", {}).get("name", "YICONG LI"), font=NAME, fill=(232, 255, 240, 255))
     pd.line((W*.14, H*.535, W*.54, H*.535), fill=(119, 190, 143, 230), width=4)
-    pd.text((W*.14, H*.575), "城市工程  /  地理数据  /  数字技术", font=SUB, fill=(158, 211, 171, 255))
-    pd.text((W*.14, H*.655), "WWW.LYC6.COM", font=LABEL, fill=(0, 230, 118, 255))
+    pd.text((W*.14, H*.575), "城市工程  ::  地理数据  ::  数字技术", font=SUB, fill=(158, 211, 171, 255))
+    pd.text((W*.14, H*.655), "HTTPS://WWW.LYC6.COM", font=LABEL, fill=(0, 230, 118, 255))
     pd.text((W*.86, H*.305), "在线", font=SMALL, fill=(158, 211, 171, 220), anchor="ra")
-    pd.text((W*.86, H*.675), "个人主页  /  GitHub", font=SMALL, fill=(116, 153, 126, 230), anchor="ra")
+    pd.text((W*.86, H*.675), "PROFILE  //  GITHUB", font=SMALL, fill=(116, 153, 126, 230), anchor="ra")
     frame = Image.alpha_composite(frame, panel)
     frames.append(frame.convert("RGB"))
 
