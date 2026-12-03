@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub statistics">
-<rect width="495" height="195" rx="12" fill="#14231C"/>
-<rect x="1" y="1" width="493" height="193" rx="11" fill="none" stroke="#3B6650"/>
-<text x="25" y="34" fill="#86D6A9" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="26" font-weight="700">GitHub 统计</text>
-<text x="470" y="33" text-anchor="end" fill="#A8CBB4" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="14" letter-spacing="1">实时数据</text>
-<path d="M25 49 H470" stroke="#355B45"/>
-<text x="25" y="82" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" letter-spacing="0.5">公开仓库</text>
-<text x="25" y="113" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">17</text>
-<text x="260" y="82" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" letter-spacing="0.5">获得星标</text>
-<text x="260" y="113" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">1</text>
-<text x="25" y="150" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" letter-spacing="0.5">被复刻数</text>
-<text x="25" y="181" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">0</text>
-<text x="260" y="150" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" letter-spacing="0.5">关注者</text>
-<text x="260" y="181" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">4</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub 统计">
+<defs><linearGradient id="cream" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#FFF8E6"/><stop offset="1" stop-color="#FFFDF7"/></linearGradient></defs>
+<rect width="495" height="195" rx="17" fill="url(#cream)" stroke="#F0C982" stroke-width="2"/>
+<path d="M1 17Q1 1 17 1H478Q494 1 494 17V55H1Z" fill="#FFE7A6"/>
+<rect x="17" y="10" width="218" height="34" rx="17" fill="#FFD978" opacity=".7"/>
+<g transform="translate(30 17)"><rect x="0" y="12" width="8" height="13" rx="2" fill="#F28C65"/><rect x="12" y="6" width="8" height="19" rx="2" fill="#F6B94B"/><rect x="24" y="0" width="8" height="25" rx="2" fill="#79C8C1"/></g>
+<text x="72" y="37" fill="#334477" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="25" font-weight="700">GitHub 统计</text>
+<rect x="382" y="12" width="96" height="29" rx="15" fill="#FFF9EA" stroke="#F1D89F"/><circle cx="397" cy="26" r="5" fill="#79C77B"/><text x="408" y="31" fill="#52618C" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="13">实时数据</text>
+<path d="M18 55H477" stroke="#F0DDB8"/>
+<g fill="#40517F" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17"><text x="24" y="83">公开仓库</text><text x="260" y="83">获得星标</text><text x="24" y="148">被复刻数</text><text x="260" y="148">关注者</text></g>
+<g fill="#293B78" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700"><text x="24" y="116">17</text><text x="260" y="116">1</text><text x="24" y="180">0</text><text x="260" y="180">4</text></g>
+<g fill="none" stroke="#F4B84F" stroke-width="2.5" stroke-linejoin="round"><path d="M427 73l5 8 9 2-6 7 1 9-9-4-8 4 1-9-6-7 9-2z"/><path d="M191 75l3 5 6 1-4 5 1 6-6-3-5 3 1-6-4-5 6-1z"/></g>
+<path d="M18 127H477" stroke="#F4E7CB"/>
+<g fill="#E8B85A" opacity=".8"><circle cx="465" cy="175" r="3"/><circle cx="451" cy="183" r="2"/><circle cx="477" cy="160" r="2"/></g>
 </svg>

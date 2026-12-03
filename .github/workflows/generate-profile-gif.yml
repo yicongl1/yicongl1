@@ -2,7 +2,7 @@ name: Generate animated profile GIF
 
 on:
   push:
-    branches: [main]
+    branches: [main, design/github-data-indigo]
     paths:
       - "profile/data.json"
       - "profile/generator/generate_gif.py"
@@ -34,8 +34,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           cp profile/profile-animated.gif /tmp/profile-animated.gif
-          git fetch origin main
-          git reset --hard origin/main
+          git fetch origin "${GITHUB_REF_NAME}"
+          git reset --hard "origin/${GITHUB_REF_NAME}"
           cp /tmp/profile-animated.gif profile/profile-animated.gif
           git add profile/profile-animated.gif
           if git diff --cached --quiet; then
@@ -43,4 +43,4 @@ jobs:
             exit 0
           fi
           git commit -m "Generate animated profile GIF"
-          git push origin HEAD:main
+          git push origin "HEAD:${GITHUB_REF_NAME}"
