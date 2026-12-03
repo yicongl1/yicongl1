@@ -17,7 +17,7 @@ FONT_PATH = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 BOLD_PATH = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 CJK_PATH = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
 CJK_BOLD_PATH = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
-RAIN_FONT = ImageFont.truetype(FONT_PATH, 16)
+RAIN_FONTS = {size: ImageFont.truetype(FONT_PATH, size) for size in (12, 14, 16, 18)}
 SMALL = ImageFont.truetype(CJK_PATH, 16)
 LABEL = ImageFont.truetype(CJK_PATH, 21)
 NAME = ImageFont.truetype(BOLD_PATH, 82)
@@ -31,12 +31,14 @@ for i in range(COLS):
     streams.append({
         "x": int(i * CELL + CELL * .16),
         "start": rng.uniform(-H, H),
-        "cycles": rng.choice([1, 1, 2, 2, 3]),
-        "length": rng.randint(12, 30),
+        "speed": rng.choice([0.32, 0.42, 0.52, 0.66, 0.78]),
+        "font_size": rng.choice([12, 14, 16, 18]),
+        "brightness": rng.uniform(0.38, 0.78),
+        "length": rng.randint(9, 22),
         "glyphs": [rng.choice(glyphs) for _ in range(42)]
     })
 
-# Deep black-green background with a subtle vignette.
+# Soft evergreen background with a subtle vignette; avoid pure black and neon green.
 base = Image.new("RGB", (W, H))
 px = base.load()
 for y in range(H):
@@ -44,17 +46,17 @@ for y in range(H):
     for x in range(W):
         vx = abs(x - W / 2) / (W / 2)
         shade = 1 - .22 * max(vx, vy)
-        px[x, y] = (int(1 * shade), int(8 * shade), int(5 * shade))
+        px[x, y] = (int(7 * shade), int(16 * shade), int(12 * shade))
 base = base.convert("RGBA")
 
 # Very faint technical grid and edge framing.
 grid = Image.new("RGBA", (W, H), (0, 0, 0, 0))
 gd = ImageDraw.Draw(grid)
 for x in range(0, W, 64):
-    gd.line((x, 0, x, H), fill=(0, 120, 62, 16), width=1)
+    gd.line((x, 0, x, H), fill=(92, 145, 111, 13), width=1)
 for y in range(0, H, 64):
     gd.line((0, y, W, y), fill=(0, 120, 62, 16), width=1)
-gd.rounded_rectangle((26, 26, W-26, H-26), radius=14, outline=(0, 230, 118, 100), width=2)
+gd.rounded_rectangle((26, 26, W-26, H-26), radius=14, outline=(112, 173, 132, 95), width=2)
 base = Image.alpha_composite(base, grid)
 
 frames = []
@@ -65,20 +67,24 @@ for frame_no in range(N):
     rd = ImageDraw.Draw(rain)
 
     for s in streams:
-        travel = H + s["length"] * 23
-        head = (s["start"] + travel * s["cycles"] * frame_no / N) % travel - s["length"] * 23
+        step = int(s["font_size"] * 1.55)
+        travel = H + s["length"] * step
+        head = (s["start"] + travel * s["speed"] * frame_no / N) % travel - s["length"] * step
+        rain_font = RAIN_FONTS[s["font_size"]]
         for j in range(s["length"]):
-            y = head - j * 23
+            y = head - j * step
             if -28 < y < H + 20:
                 glyph_shift = (frame_no * len(s["glyphs"])) // N
                 glyph = s["glyphs"][(j + glyph_shift) % len(s["glyphs"])]
                 fade = 1 - j / s["length"]
-                alpha = int(22 + 205 * fade)
+                alpha = int(10 + 155 * fade * s["brightness"])
                 if j == 0:
-                    color = (205, 255, 225, 250)
+                    color = (190, 226, 200, int(175 + 55 * s["brightness"]))
                 else:
-                    color = (0, int(85 + 140 * fade), int(48 + 60 * fade), alpha)
-                rd.text((s["x"], y), glyph, font=RAIN_FONT, fill=color)
+                    green = int(82 + 82 * fade * s["brightness"])
+                    blue = int(91 + 37 * fade * s["brightness"])
+                    color = (int(48 + 24 * fade), green, blue, alpha)
+                rd.text((s["x"], y), glyph, font=rain_font, fill=color)
 
     # Slight glow on the rain, then crisp glyphs above it.
     frame = Image.alpha_composite(frame, rain.filter(ImageFilter.GaussianBlur(3)))
@@ -88,18 +94,18 @@ for frame_no in range(N):
     panel = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     pd = ImageDraw.Draw(panel)
     panel_box = (W*.105, H*.265, W*.895, H*.735)
-    pd.rounded_rectangle(panel_box, radius=26, fill=(0, 8, 6, 210), outline=(0, 230, 118, 115), width=2)
+    pd.rounded_rectangle(panel_box, radius=26, fill=(10, 21, 16, 214), outline=(112, 173, 132, 125), width=2)
 
     # Animated small status points, restrained and functional.
     pulse = int(130 + 100 * (0.5 + 0.5 * math.sin(2 * math.pi * frame_no / FPS)))
-    pd.ellipse((W*.135, H*.315, W*.135+12, H*.315+12), fill=(60, 255, 150, pulse))
-    pd.text((W*.15, H*.303), "LYC6  /  个人主页", font=SMALL, fill=(95, 235, 155, 255))
+    pd.ellipse((W*.135, H*.315, W*.135+12, H*.315+12), fill=(126, 202, 151, pulse))
+    pd.text((W*.15, H*.303), "LYC6  /  个人主页", font=SMALL, fill=(158, 211, 171, 255))
     pd.text((W*.14, H*.405), DATA.get("identity", {}).get("name", "YICONG LI"), font=NAME, fill=(232, 255, 240, 255))
-    pd.line((W*.14, H*.535, W*.54, H*.535), fill=(0, 230, 118, 230), width=4)
-    pd.text((W*.14, H*.575), "城市工程  /  地理数据  /  数字技术", font=SUB, fill=(95, 235, 155, 255))
+    pd.line((W*.14, H*.535, W*.54, H*.535), fill=(119, 190, 143, 230), width=4)
+    pd.text((W*.14, H*.575), "城市工程  /  地理数据  /  数字技术", font=SUB, fill=(158, 211, 171, 255))
     pd.text((W*.14, H*.655), "WWW.LYC6.COM", font=LABEL, fill=(0, 230, 118, 255))
-    pd.text((W*.86, H*.305), "在线", font=SMALL, fill=(95, 235, 155, 220), anchor="ra")
-    pd.text((W*.86, H*.675), "个人主页  /  GitHub", font=SMALL, fill=(65, 150, 100, 230), anchor="ra")
+    pd.text((W*.86, H*.305), "在线", font=SMALL, fill=(158, 211, 171, 220), anchor="ra")
+    pd.text((W*.86, H*.675), "个人主页  /  GitHub", font=SMALL, fill=(116, 153, 126, 230), anchor="ra")
     frame = Image.alpha_composite(frame, panel)
     frames.append(frame.convert("RGB"))
 
