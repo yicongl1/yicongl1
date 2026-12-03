@@ -6,10 +6,10 @@
 </defs>
 <rect width="1440" height="265" rx="18" fill="url(#panel)"/><rect width="1440" height="265" rx="18" fill="url(#grain)"/><rect width="1440" height="265" rx="18" fill="url(#scan)"/>
 <rect x="18" y="18" width="1404" height="229" rx="12" fill="none" stroke="#00A85A" stroke-opacity=".72" stroke-width="1.5"/>
-<circle cx="52" cy="53" r="6" fill="#00E676"/><text x="78" y="63" fill="#7CF2A8" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="29" font-weight="700">近期动态</text><path d="M78 79H1360" stroke="#00A85A" stroke-opacity=".48"/>
-<g fill="#DDE8E0" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="22">
-<text x="78" y="119">01  /  建设个人网站，整理个人文件与项目记录。</text>
-<text x="78" y="160">02  /  准备参与 Humanitarian OpenStreetMap Team，并学习 QGIS / OSGeo 社区实践。</text>
-<text x="78" y="201">03  /  目前在上海寻找正式工作，目标职位：Digital Project Engineer / 数字化项目工程师 / 技术项目工程师。</text>
-<text x="78" y="242">04  /  关注智慧城市、GIS、数字孪生、能源与基础设施、城市数据。</text></g>
+<circle cx="52" cy="53" r="6" fill="#00E676"/><text x="78" y="63" fill="#7CF2A8" font-family="DejaVu Sans Mono,monospace,Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="700">root@lyc6:~# 近期动态</text><path d="M78 79H1360" stroke="#00A85A" stroke-opacity=".48"/>
+<g fill="#C7F8D8" font-family="DejaVu Sans Mono,monospace,Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="21">
+<text x="78" y="119">01  // 建设个人网站，整理个人文件与项目记录。</text>
+<text x="78" y="160">02  // 准备参与 Humanitarian OpenStreetMap Team，并学习 QGIS / OSGeo 社区实践。</text>
+<text x="78" y="201">03  // 目前在上海寻找正式工作，目标职位：Digital Project Engineer / 数字化项目工程师 / 技术项目工程师。</text>
+<text x="78" y="242">04  // 关注智慧城市、GIS、数字孪生、能源与基础设施、城市数据。</text></g>
 <g fill="#89948D" opacity=".55"><circle cx="1368" cy="210" r="2.5"/><circle cx="1355" cy="222" r="1.7"/><circle cx="1380" cy="229" r="1.8"/></g></svg>
