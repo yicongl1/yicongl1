@@ -113,10 +113,27 @@ for frame_no in range(N):
     pd.text((W*.15, H*.303), "[ LYC6 // PERSONAL_PROFILE ]", font=SMALL, fill=(158, 211, 171, 255))
     pd.text((W*.14, H*.405), DATA.get("identity", {}).get("name", "YICONG LI"), font=NAME, fill=(232, 255, 240, 255))
     pd.line((W*.14, H*.535, W*.54, H*.535), fill=(119, 190, 143, 230), width=4)
-    pd.text((W*.14, H*.575), "城市工程  ::  地理数据  ::  数字技术", font=SUB, fill=(158, 211, 171, 255))
-    pd.text((W*.14, H*.655), "HTTPS://WWW.LYC6.COM", font=LABEL, fill=(0, 230, 118, 255))
+    # Terminal-style personal introduction: each line types in, then remains visible.
+    intro_lines = [
+        "BOOT: 城市工程 / 地理数据",
+        "MODULE: GIS / DIGITAL SYSTEMS",
+        "IDENTITY: YICONG LI // ONLINE"
+    ]
+    elapsed = max(0.0, frame_no / FPS - 0.45)
+    cursor_on = (frame_no // max(1, FPS // 2)) % 2 == 0
+    line_y = [H*.565, H*.610, H*.655]
+    for idx, line in enumerate(intro_lines):
+        before = sum(len(item) / 14.0 + 0.34 for item in intro_lines[:idx])
+        typing_time = max(0.0, elapsed - before)
+        visible_count = min(len(line), int(typing_time * 14.0))
+        if visible_count > 0:
+            shown = line[:visible_count]
+            if visible_count < len(line) and cursor_on:
+                shown += "_"
+            pd.text((W*.14, line_y[idx]), shown, font=SMALL, fill=(125, 255, 170, 255))
+    pd.text((W*.14, H*.700), "HTTPS://WWW.LYC6.COM", font=LABEL, fill=(0, 230, 118, 255))
     pd.text((W*.86, H*.305), "在线", font=SMALL, fill=(158, 211, 171, 220), anchor="ra")
-    pd.text((W*.86, H*.675), "PROFILE  //  GITHUB", font=SMALL, fill=(116, 153, 126, 230), anchor="ra")
+    pd.text((W*.86, H*.700), "PROFILE  //  GITHUB", font=SMALL, fill=(116, 153, 126, 230), anchor="ra")
     frame = Image.alpha_composite(frame, panel)
     frames.append(frame.convert("RGB"))
 
