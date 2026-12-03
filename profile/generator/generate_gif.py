@@ -118,9 +118,9 @@ for frame_no in range(N):
     pd.line((W*.14, H*.535, W*.54, H*.535), fill=(119, 190, 143, 230), width=4)
     # Terminal-style personal introduction: each line types in, then remains visible.
     intro_lines = [
-        "BOOT: 城市工程 / GIS",
-        "MODULE: DIGITAL SYSTEMS",
-        "IDENTITY: YICONG LI // ONLINE"
+        "BOOT: 城市工程 / 信息工程",
+        "IDENTITY: yicongl1 // ONLINE",
+        "MODULE: LYC6.COM"
     ]
     elapsed = max(0.0, frame_no / FPS - 0.35)
     cursor_on = (frame_no // max(1, FPS // 2)) % 2 == 0
