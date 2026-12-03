@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="265" viewBox="0 0 1440 265" role="img" aria-label="近期动态">
 <defs>
-<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080B09"/><stop offset="1" stop-color="#0B100D"/></linearGradient>
-<pattern id="grain" width="29" height="23" patternUnits="userSpaceOnUse"><circle cx="3" cy="5" r=".8" fill="#AEB8B0" opacity=".20"/><circle cx="17" cy="13" r=".65" fill="#AEB8B0" opacity=".15"/><circle cx="25" cy="3" r=".55" fill="#D1D8D2" opacity=".13"/><circle cx="9" cy="20" r=".55" fill="#AEB8B0" opacity=".14"/></pattern>
-<pattern id="scan" width="3" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H3" stroke="#C3CCC5" stroke-opacity=".055" stroke-width=".5"/></pattern>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020604"/><stop offset="1" stop-color="#050907"/></linearGradient>
+<pattern id="grain" width="29" height="23" patternUnits="userSpaceOnUse"><circle cx="3" cy="5" r=".8" fill="#AEB8B0" opacity=".34"/><circle cx="17" cy="13" r=".65" fill="#AEB8B0" opacity=".27"/><circle cx="25" cy="3" r=".55" fill="#D1D8D2" opacity=".23"/><circle cx="9" cy="20" r=".55" fill="#AEB8B0" opacity=".24"/></pattern>
+<pattern id="scan" width="3" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H3" stroke="#C3CCC5" stroke-opacity=".085" stroke-width=".5"/></pattern>
 </defs>
 <rect width="1440" height="265" rx="18" fill="url(#panel)"/><rect width="1440" height="265" rx="18" fill="url(#grain)"/><rect width="1440" height="265" rx="18" fill="url(#scan)"/>
-<rect x="18" y="18" width="1404" height="229" rx="12" fill="none" stroke="#82968A" stroke-opacity=".58" stroke-width="1.5"/>
-<circle cx="52" cy="53" r="6" fill="#91C6A0"/><text x="78" y="63" fill="#A9D7B5" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="29" font-weight="700">近期动态</text><path d="M78 79H1360" stroke="#82968A" stroke-opacity=".32"/>
-<g fill="#D5E0D8" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="22">
+<rect x="18" y="18" width="1404" height="229" rx="12" fill="none" stroke="#00A85A" stroke-opacity=".72" stroke-width="1.5"/>
+<circle cx="52" cy="53" r="6" fill="#00E676"/><text x="78" y="63" fill="#7CF2A8" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="29" font-weight="700">近期动态</text><path d="M78 79H1360" stroke="#00A85A" stroke-opacity=".48"/>
+<g fill="#DDE8E0" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="22">
 <text x="78" y="119">01  /  建设个人网站，整理个人文件与项目记录。</text>
 <text x="78" y="160">02  /  准备参与 Humanitarian OpenStreetMap Team，并学习 QGIS / OSGeo 社区实践。</text>
 <text x="78" y="201">03  /  目前在上海寻找正式工作，目标职位：Digital Project Engineer / 数字化项目工程师 / 技术项目工程师。</text>
 <text x="78" y="242">04  /  关注智慧城市、GIS、数字孪生、能源与基础设施、城市数据。</text></g>
-<g fill="#A6B4AA" opacity=".55"><circle cx="1368" cy="210" r="2.5"/><circle cx="1355" cy="222" r="1.7"/><circle cx="1380" cy="229" r="1.8"/></g></svg>
+<g fill="#89948D" opacity=".55"><circle cx="1368" cy="210" r="2.5"/><circle cx="1355" cy="222" r="1.7"/><circle cx="1380" cy="229" r="1.8"/></g></svg>
