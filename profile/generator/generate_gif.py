@@ -106,11 +106,11 @@ for frame_no in range(N):
                 if alpha < 3:
                     continue
                 if j == 0:
-                    color = (205, 255, 222, int((225 + 30 * s["brightness"]) * edge_fade))
+                    color = (205, 255, 214, int((235 + 20 * s["brightness"]) * edge_fade))
                 else:
-                    green = int(55 + 190 * fade * s["brightness"])
-                    blue = int(62 + 105 * fade * s["brightness"])
-                    color = (int(8 + 18 * fade * s["brightness"]), green, blue, alpha)
+                    green = int(72 + 183 * fade * s["brightness"])
+                    blue = int(24 + 48 * fade * s["brightness"])
+                    color = (int(2 + 5 * fade * s["brightness"]), green, blue, alpha)
                 rd.text((s["x"], y), glyph, font=rain_font, fill=color)
 
     # Slight glow on the rain, then crisp glyphs above it.
@@ -126,9 +126,9 @@ for frame_no in range(N):
     # Animated small status points, restrained and functional.
     pulse = int(130 + 100 * (0.5 + 0.5 * math.sin(2 * math.pi * frame_no / FPS)))
     pd.ellipse((W*.135, H*.315, W*.135+12, H*.315+12), fill=(0, 230, 118, pulse))
-    pd.text((W*.15, H*.303), "[ YICONG L1 // GITHUB_PROFILE ]", font=SMALL, fill=(158, 211, 171, 255))
+    pd.text((W*.15, H*.303), "[ YICONG L1 // GITHUB_PROFILE ]", font=SMALL, fill=(0, 255, 65, 255))
     pd.text((W*.14, H*.405), DATA.get("identity", {}).get("name", "YICONG LI"), font=NAME, fill=(232, 255, 240, 255))
-    pd.line((W*.14, H*.535, W*.54, H*.535), fill=(119, 190, 143, 230), width=4)
+    pd.line((W*.14, H*.535, W*.54, H*.535), fill=(0, 190, 65, 230), width=4)
     # Terminal-style personal introduction: each line types in, then remains visible.
     intro_lines = [
         "BOOT: 城市工程 / 信息工程",
@@ -146,8 +146,8 @@ for frame_no in range(N):
             shown = line[:visible_count]
             if visible_count < len(line) and cursor_on:
                 shown += "_"
-            pd.text((W*.14, line_y[idx]), shown, font=SMALL, fill=(125, 255, 170, 255))
-    pd.text((W*.86, H*.305), "在线", font=SMALL, fill=(158, 211, 171, 220), anchor="ra")
+            pd.text((W*.14, line_y[idx]), shown, font=SMALL, fill=(0, 255, 65, 255))
+    pd.text((W*.86, H*.305), "在线", font=SMALL, fill=(0, 220, 65, 235), anchor="ra")
     frame = Image.alpha_composite(frame, panel)
     frames.append(frame.convert("RGB"))
 
