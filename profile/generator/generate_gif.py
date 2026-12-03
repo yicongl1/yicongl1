@@ -115,17 +115,17 @@ for frame_no in range(N):
     pd.line((W*.14, H*.535, W*.54, H*.535), fill=(119, 190, 143, 230), width=4)
     # Terminal-style personal introduction: each line types in, then remains visible.
     intro_lines = [
-        "BOOT: 城市工程 / 地理数据",
-        "MODULE: GIS / DIGITAL SYSTEMS",
+        "BOOT: 城市工程 / GIS",
+        "MODULE: DIGITAL SYSTEMS",
         "IDENTITY: YICONG LI // ONLINE"
     ]
-    elapsed = max(0.0, frame_no / FPS - 0.45)
+    elapsed = max(0.0, frame_no / FPS - 0.35)
     cursor_on = (frame_no // max(1, FPS // 2)) % 2 == 0
     line_y = [H*.565, H*.610, H*.655]
     for idx, line in enumerate(intro_lines):
-        before = sum(len(item) / 14.0 + 0.34 for item in intro_lines[:idx])
+        before = sum(len(item) / 22.0 + 0.22 for item in intro_lines[:idx])
         typing_time = max(0.0, elapsed - before)
-        visible_count = min(len(line), int(typing_time * 14.0))
+        visible_count = min(len(line), int(typing_time * 22.0))
         if visible_count > 0:
             shown = line[:visible_count]
             if visible_count < len(line) and cursor_on:
