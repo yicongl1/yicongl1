@@ -1,34 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="280" viewBox="0 0 1440 280" role="img" aria-label="关于我">
 <defs>
   <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#020604"/><stop offset=".52" stop-color="#07110B"/><stop offset="1" stop-color="#030705"/>
+    <stop offset="0" stop-color="#020604"/>
+    <stop offset=".48" stop-color="#07140C"/>
+    <stop offset="1" stop-color="#020503"/>
   </linearGradient>
-  <radialGradient id="screenGlow" cx="42%" cy="12%" r="88%">
-    <stop offset="0" stop-color="#17452A" stop-opacity=".48"/>
-    <stop offset=".48" stop-color="#0A2415" stop-opacity=".22"/>
-    <stop offset="1" stop-color="#010302" stop-opacity=".82"/>
+  <radialGradient id="glow" cx="38%" cy="8%" r="92%">
+    <stop offset="0" stop-color="#1B5632" stop-opacity=".42"/>
+    <stop offset=".42" stop-color="#0D2B19" stop-opacity=".23"/>
+    <stop offset="1" stop-color="#010302" stop-opacity=".72"/>
   </radialGradient>
-  <linearGradient id="edgeLight" x1="0" y1="0" x2="0" y2="1">
-    <stop stop-color="#6ED69A" stop-opacity=".12"/>
-    <stop offset=".42" stop-color="#0B2A19" stop-opacity="0"/>
-    <stop offset="1" stop-color="#020604" stop-opacity=".32"/>
+  <linearGradient id="vignette" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#020604" stop-opacity=".04"/>
+    <stop offset=".55" stop-color="#020604" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000000" stop-opacity=".42"/>
   </linearGradient>
-  <pattern id="scanlines" width="4" height="5" patternUnits="userSpaceOnUse">
-    <path d="M0 4.5H4" stroke="#B8D9C3" stroke-opacity=".035" stroke-width=".6"/>
-  </pattern>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#39A96A" stop-opacity=".12"/>
+    <stop offset=".5" stop-color="#72D99A" stop-opacity=".30"/>
+    <stop offset="1" stop-color="#39A96A" stop-opacity=".12"/>
+  </linearGradient>
 </defs>
 <rect width="1440" height="280" rx="18" fill="url(#base)"/>
-<rect width="1440" height="280" rx="18" fill="url(#screenGlow)"/>
-<rect width="1440" height="280" rx="18" fill="url(#edgeLight)"/>
-<rect width="1440" height="280" rx="18" fill="url(#scanlines)"/>
-<rect x="18" y="18" width="1404" height="244" rx="12" fill="none" stroke="#48A96F" stroke-opacity=".66" stroke-width="1.5"/>
+<rect width="1440" height="280" rx="18" fill="url(#glow)"/>
+<rect width="1440" height="280" rx="18" fill="url(#vignette)"/>
+<rect x="18" y="18" width="1404" height="244" rx="12" fill="none" stroke="url(#rim)" stroke-width="1.6"/>
 <circle cx="52" cy="53" r="6" fill="#00D978"/>
 <text x="78" y="64" fill="#8BE6AA" font-family="DejaVu Sans Mono,monospace,Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="700">root@lyc6:~# 关于我</text>
-<path d="M78 84H1360" stroke="#3B9C64" stroke-opacity=".52"/>
+<path d="M78 84H1360" stroke="#3B9C64" stroke-opacity=".48"/>
 <g fill="#D1F3DC" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20">
-<text x="78" y="126">01  // 我毕业于贡比涅技术大学（UTC）城市工程专业，拥有上海大学信息工程学士背景。</text>
-<text x="78" y="163">02  // 我的经历连接城市与数字技术：GIS 与城市数据分析、数据库和工程仿真，也参与建筑项目现场协调。</text>
-<text x="78" y="200">03  // 我也做过无人机、机器人和嵌入式控制项目，喜欢从实际问题出发，用工程方法把事情做得更好。</text>
-<text x="78" y="237">04  // 可使用中文、英语和法语交流。</text>
+<text x="78" y="118">01  // 我毕业于贡比涅技术大学（UTC）城市工程专业，拥有上海大学信息工程学士背景。</text>
+<text x="78" y="155">02  // 我的经历连接城市与数字技术：GIS 与城市数据分析、数据库和工程仿真，也参与建筑项目现场协调。</text>
+<text x="78" y="192">03  // 我也做过无人机、机器人和嵌入式控制项目，喜欢从实际问题出发，用工程方法把事情做得更好。</text>
+<text x="78" y="229">04  // 可使用中文、英语和法语交流。</text>
 </g>
 </svg>
