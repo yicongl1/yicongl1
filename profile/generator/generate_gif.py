@@ -24,6 +24,11 @@ NAME = ImageFont.truetype(BOLD_PATH, 82)
 SUB = ImageFont.truetype(CJK_BOLD_PATH, 21)
 OUT = os.path.join(ROOT, "profile-animated.gif")
 
+
+def smoothstep(a, b, value):
+    x = max(0.0, min(1.0, (value - a) / (b - a)))
+    return x * x * (3.0 - 2.0 * x)
+
 rng = random.Random(20261128)
 glyphs = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZｱｲｳｴｵｶｷｸｹｺｻｼｽｾｿﾀﾁﾂﾃﾄﾅﾆﾇﾈﾉﾊﾋﾌﾍﾎﾏﾐﾑﾒﾓﾔﾕﾖﾗﾘﾙﾚﾛﾜ"
 streams = []
@@ -93,9 +98,6 @@ for frame_no in range(N):
                 glyph = s["glyphs"][(j + glyph_shift) % len(s["glyphs"])]
                 # Softly fade streams as they enter and leave the screen instead of cutting off at the frame edge.
                 fade = 1 - j / s["length"]
-                def smoothstep(a, b, value):
-                    x = max(0.0, min(1.0, (value - a) / (b - a)))
-                    return x * x * (3.0 - 2.0 * x)
                 # A long phosphor fade-in/fade-out makes each complete stream drift
                 # through the screen and disappear only after its tail has passed.
                 top_fade = smoothstep(-72.0, 170.0, y)
