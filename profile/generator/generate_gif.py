@@ -68,7 +68,6 @@ for x in range(0, W, 64):
     gd.line((x, 0, x, H), fill=(92, 145, 111, 13), width=1)
 for y in range(0, H, 64):
     gd.line((0, y, W, y), fill=(0, 120, 62, 16), width=1)
-gd.rounded_rectangle((26, 26, W-26, H-26), radius=14, outline=(112, 173, 132, 95), width=2)
 base = Image.alpha_composite(base, grid)
 
 # Subtle CRT scanlines only; tonal depth comes from the layered vignette above, not visible speckle.
