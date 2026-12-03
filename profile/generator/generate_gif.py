@@ -36,7 +36,7 @@ for i in range(COLS):
     streams.append({
         "x": int(i * CELL + CELL * .16),
         "start": rng.uniform(-H, H),
-        "cycles": rng.choice([1, 1, 2, 2, 3]),
+        "cycles": rng.choice([1, 1, 1, 1, 1, 2]),
         "font_size": rng.choice([12, 14, 16, 18]),
         "brightness": rng.uniform(0.62, 1.0),
         "length": rng.randint(12, 28),
@@ -126,7 +126,7 @@ for frame_no in range(N):
     # Animated small status points, restrained and functional.
     pulse = int(130 + 100 * (0.5 + 0.5 * math.sin(2 * math.pi * frame_no / FPS)))
     pd.ellipse((W*.135, H*.315, W*.135+12, H*.315+12), fill=(0, 230, 118, pulse))
-    pd.text((W*.15, H*.303), "[ LYC6 // PERSONAL_PROFILE ]", font=SMALL, fill=(158, 211, 171, 255))
+    pd.text((W*.15, H*.303), "[ YICONG L1 // GITHUB_PROFILE ]", font=SMALL, fill=(158, 211, 171, 255))
     pd.text((W*.14, H*.405), DATA.get("identity", {}).get("name", "YICONG LI"), font=NAME, fill=(232, 255, 240, 255))
     pd.line((W*.14, H*.535, W*.54, H*.535), fill=(119, 190, 143, 230), width=4)
     # Terminal-style personal introduction: each line types in, then remains visible.
