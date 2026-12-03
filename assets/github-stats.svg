@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub statistics">
-<rect width="495" height="195" rx="12" fill="#151D2E"/>
-<rect x="1" y="1" width="493" height="193" rx="11" fill="none" stroke="#52617D"/>
-<text x="25" y="34" fill="#A5B4FC" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="26" font-weight="700">GitHub 统计</text>
-<text x="470" y="33" text-anchor="end" fill="#B5C0D6" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="14" letter-spacing="1">实时数据</text>
-<path d="M25 49 H470" stroke="#52617D"/>
-<text x="25" y="82" fill="#DCE3F1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" letter-spacing="0.5">公开仓库</text>
+<rect width="495" height="195" rx="12" fill="#111D34"/>
+<rect x="1" y="1" width="493" height="193" rx="11" fill="none" stroke="#526B91"/>
+<text x="25" y="34" fill="#F2C66D" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="26" font-weight="700">GitHub 统计</text>
+<text x="470" y="33" text-anchor="end" fill="#C0CDE2" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="14" letter-spacing="1">实时数据</text>
+<path d="M25 49 H470" stroke="#526B91"/>
+<text x="25" y="82" fill="#DCE5F5" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" letter-spacing="0.5">公开仓库</text>
 <text x="25" y="113" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">17</text>
-<text x="260" y="82" fill="#DCE3F1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" letter-spacing="0.5">获得星标</text>
+<text x="260" y="82" fill="#DCE5F5" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" letter-spacing="0.5">获得星标</text>
 <text x="260" y="113" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">1</text>
-<text x="25" y="150" fill="#DCE3F1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" letter-spacing="0.5">被复刻数</text>
+<text x="25" y="150" fill="#DCE5F5" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" letter-spacing="0.5">被复刻数</text>
 <text x="25" y="181" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">0</text>
-<text x="260" y="150" fill="#DCE3F1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" letter-spacing="0.5">关注者</text>
+<text x="260" y="150" fill="#DCE5F5" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="17" letter-spacing="0.5">关注者</text>
 <text x="260" y="181" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="30" font-weight="700">4</text>
 </svg>
