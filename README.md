@@ -14,16 +14,18 @@
 <hr />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/design/github-data-indigo/assets/profile-data-header-v2.svg?v=20261203b" width="100%" alt="GitHub 数据" />
+  <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/design/github-data-indigo/assets/profile-data-header-v2.svg?v=20261203c" width="100%" alt="GitHub 数据" />
 </div>
 
-<div align="center">
-  <a href="https://github.com/yicongl1"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/design/github-data-indigo/assets/github-stats.svg?v=20261203b" width="49%" alt="GitHub 统计" /></a>
-  <a href="https://github.com/yicongl1"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/design/github-data-indigo/assets/github-streak.svg?v=20261203b" width="49%" alt="贡献活动" /></a>
-</div>
+<table width="100%" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="https://github.com/yicongl1"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/design/github-data-indigo/assets/github-stats.svg?v=20261203c" width="100%" alt="GitHub 统计" /></a></td>
+    <td width="50%" align="center" valign="top"><a href="https://github.com/yicongl1"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/design/github-data-indigo/assets/github-streak.svg?v=20261203c" width="100%" alt="贡献活动" /></a></td>
+  </tr>
+</table>
 
 <div align="center">
-  <a href="https://github.com/yicongl1"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/design/github-data-indigo/assets/github-languages.svg?v=20261203b" width="100%" alt="常用编程语言" /></a>
+  <a href="https://github.com/yicongl1"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/design/github-data-indigo/assets/github-languages.svg?v=20261203c" width="100%" alt="常用编程语言" /></a>
 </div>
 
 ---
