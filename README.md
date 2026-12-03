@@ -17,12 +17,7 @@
   <img src="https://raw.githubusercontent.com/yicongl1/yicongl1/b2e6fe5f8e3e9dfae14857b62ee297bccf1dbcc2/assets/profile-data-header-v2.svg?v=20261203d" width="100%" alt="GitHub 数据" />
 </div>
 
-<table width="100%" align="center" cellpadding="0" cellspacing="0">
-  <tr>
-    <td width="50%" align="center" valign="top"><a href="https://github.com/yicongl1"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/b2e6fe5f8e3e9dfae14857b62ee297bccf1dbcc2/assets/github-stats.svg?v=20261203d" width="100%" alt="GitHub 统计" /></a></td>
-    <td width="50%" align="center" valign="top"><a href="https://github.com/yicongl1"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/b2e6fe5f8e3e9dfae14857b62ee297bccf1dbcc2/assets/github-streak.svg?v=20261203d" width="100%" alt="贡献活动" /></a></td>
-  </tr>
-</table>
+<div align="center"><a href="https://github.com/yicongl1"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/b2e6fe5f8e3e9dfae14857b62ee297bccf1dbcc2/assets/github-stats.svg?v=20261203e" width="50%" alt="GitHub 统计" /></a><a href="https://github.com/yicongl1"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/b2e6fe5f8e3e9dfae14857b62ee297bccf1dbcc2/assets/github-streak.svg?v=20261203e" width="50%" alt="贡献活动" /></a></div>
 
 <div align="center">
   <a href="https://github.com/yicongl1"><img src="https://raw.githubusercontent.com/yicongl1/yicongl1/b2e6fe5f8e3e9dfae14857b62ee297bccf1dbcc2/assets/github-languages.svg?v=20261203d" width="100%" alt="常用编程语言" /></a>
