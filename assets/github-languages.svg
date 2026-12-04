@@ -1,31 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="190" viewBox="0 0 1100 190" role="img" aria-label="常用编程语言">
-<defs><linearGradient id="lav" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#F1ECFF"/><stop offset="1" stop-color="#FBF8FF"/></linearGradient></defs>
-<rect width="1100" height="190" rx="17" fill="url(#lav)" stroke="#B7A2F4" stroke-width="2"/>
-<path d="M1 17Q1 1 17 1H1083Q1099 1 1099 17V55H1Z" fill="#DCD1FF"/>
-<g fill="#5965B8"><path d="M28 20l-12 10 12 10v-7l-6-3 6-3zM47 20l12 10-12 10v-7l6-3-6-3zM39 17l-5 26h5l5-26z"/></g>
-<text x="73" y="37" fill="#3D467F" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="700">常用编程语言</text>
-<rect x="931" y="12" width="150" height="30" rx="15" fill="#F8F5FF" stroke="#C8B9F7"/><text x="1006" y="32" text-anchor="middle" fill="#655C9D" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="14">✦ 仓库语言分布</text>
-<g fill="#FFF1A8"><path d="M572 8l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M621 30l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
-<path d="M18 55H1082" stroke="#C9B9F5"/>
-<rect x="30" y="67" width="1040" height="12" rx="6" fill="#E5DDF8"/>
-<rect x="30" y="67" width="965.2" height="12" rx="6" fill="#FFD45E"/>
-<rect x="995.2" y="67" width="66.7" height="12" fill="#78B8FF"/>
-<rect x="1061.9" y="67" width="2.4" height="12" fill="#91D3F2"/>
-<rect x="1064.3" y="67" width="2.3" height="12" fill="#A99AF5"/>
-<rect x="1066.6" y="67" width="1.7" height="12" fill="#FFA66F"/>
-<rect x="1068.3" y="67" width=".6" height="12" fill="#F28DB5"/>
-<rect x="1068.9" y="67" width=".5" height="12" fill="#6FD1B5"/>
-<rect x="1069.4" y="67" width=".6" height="12" fill="#C69CEB"/>
-<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19" fill="#465184">
-<circle cx="38" cy="112" r="7" fill="#FFC94F"/><text x="55" y="119">HTML  92.75%</text>
-<circle cx="310" cy="112" r="7" fill="#69AFFF"/><text x="327" y="119">Jupyter Notebook  6.41%</text>
-<circle cx="586" cy="112" r="7" fill="#83C9EE"/><text x="603" y="119">C++  0.23%</text>
-<circle cx="842" cy="112" r="7" fill="#A18AF0"/><text x="859" y="119">Python  0.22%</text>
-<circle cx="38" cy="155" r="7" fill="#FFA66F"/><text x="55" y="162">Lua  0.16%</text>
-<circle cx="310" cy="155" r="7" fill="#F28DB5"/><text x="327" y="162">JavaScript  0.05%</text>
-<circle cx="586" cy="155" r="7" fill="#6FD1B5"/><text x="603" y="162">CSS  0.05%</text>
-<circle cx="842" cy="155" r="7" fill="#C69CEB"/><text x="859" y="162">C#  0.05%</text>
-</g>
-<g fill="#B9A5F0" opacity=".55"><path d="M1015 188q12-19 25 0q13-15 25 0z"/></g>
-<g fill="#FFF0A3"><path d="M1041 93l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g>
+<rect width="1100" height="190" rx="12" fill="#14231C"/>
+<rect x="1" y="1" width="1098" height="188" rx="11" fill="none" stroke="#3B6650"/>
+<text x="32" y="38" fill="#86D6A9" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="28" font-weight="700">常用编程语言</text>
+<text x="1068" y="36" text-anchor="end" fill="#A8CBB4" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="13" letter-spacing="1">仓库语言分布</text>
+<path d="M32 49 H1068" stroke="#86D6A9" stroke-opacity="0.65" stroke-width="2"/>
+<rect x="32" y="58" width="1036" height="9" rx="4.5" fill="#355B45"/>
+<rect x="32.00" y="58" width="957.83" height="9" fill="#00E676"/>
+<rect x="989.83" y="58" width="69.10" height="9" fill="#FF6B35"/>
+<rect x="1058.93" y="58" width="2.48" height="9" fill="#4DA3FF"/>
+<rect x="1061.41" y="58" width="2.42" height="9" fill="#B388FF"/>
+<rect x="1063.83" y="58" width="1.69" height="9" fill="#FFD166"/>
+<rect x="1065.52" y="58" width="0.55" height="9" fill="#EF476F"/>
+<rect x="1066.07" y="58" width="0.52" height="9" fill="#06D6A0"/>
+<rect x="1066.59" y="58" width="0.50" height="9" fill="#9B5DE5"/>
+<circle cx="39" cy="107" r="6" fill="#00E676"/>
+<text x="54" y="112" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19">HTML  92.45%</text>
+<circle cx="306" cy="107" r="6" fill="#FF6B35"/>
+<text x="321" y="112" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19">Jupyter Notebook  6.67%</text>
+<circle cx="573" cy="107" r="6" fill="#4DA3FF"/>
+<text x="588" y="112" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19">C++  0.24%</text>
+<circle cx="840" cy="107" r="6" fill="#B388FF"/>
+<text x="855" y="112" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19">Python  0.23%</text>
+<circle cx="39" cy="149" r="6" fill="#FFD166"/>
+<text x="54" y="154" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19">Lua  0.16%</text>
+<circle cx="306" cy="149" r="6" fill="#EF476F"/>
+<text x="321" y="154" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19">JavaScript  0.05%</text>
+<circle cx="573" cy="149" r="6" fill="#06D6A0"/>
+<text x="588" y="154" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19">CSS  0.05%</text>
+<circle cx="840" cy="149" r="6" fill="#9B5DE5"/>
+<text x="855" y="154" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="19">C#  0.05%</text>
 </svg>
