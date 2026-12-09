@@ -7,7 +7,7 @@
 <path d="M165 58 V165 M330 58 V165" stroke="#A8B5AE" stroke-width="1"/>
 <text x="82" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="700">765</text>
 <text x="82" y="126" text-anchor="middle" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="15">总贡献数</text>
-<text x="247" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="700">1</text>
+<text x="247" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="700">0</text>
 <text x="247" y="126" text-anchor="middle" fill="#86D6A9" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700">当前连续贡献</text>
 <text x="412" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="32" font-weight="700">27</text>
 <text x="412" y="126" text-anchor="middle" fill="#DCEBE1" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="15">最长连续贡献</text>
